@@ -120,14 +120,6 @@ export function SiteFooter() {
               >
                 healtinturkey.com ↗
               </a>
-              <a
-                href="https://www.dralicetinkaya.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-zinc-900"
-              >
-                dralicetinkaya.com ↗
-              </a>
             </div>
           </div>
         </div>
