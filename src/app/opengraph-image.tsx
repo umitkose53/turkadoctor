@@ -154,7 +154,7 @@ export default function OpengraphImage() {
               marginBottom: 30,
             }}
           >
-            Türkiye'nin en kapsamlı doktor ve klinik rehberi
+            {"Türkiye'nin en kapsamlı doktor ve klinik rehberi"}
           </div>
 
           {/* Stat badges */}

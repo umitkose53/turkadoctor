@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageShell } from "@/components/site/PageShell";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -53,7 +54,7 @@ export default function KvkkPage() {
         KVKK m.11 uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme,
         düzeltilmesini veya silinmesini isteme, işlenme amacını öğrenme ve diğer
         kanunda sayılan haklara sahipsiniz. Talepleriniz için{" "}
-        <a href="/iletisim">iletişim</a> sayfasından bize ulaşabilirsiniz.
+        <Link href="/iletisim">iletişim</Link> sayfasından bize ulaşabilirsiniz.
       </p>
 
       <h2>Veri Sorumlusu</h2>
@@ -65,7 +66,7 @@ export default function KvkkPage() {
       <p className="text-xs text-zinc-500">
         Bu metin genel bilgilendirme amaçlıdır ve hukuki danışmanlık yerine
         geçmez. Resmî KVKK aydınlatma metni{" "}
-        <a href="/aydinlatma-metni">aydınlatma metni</a> sayfasında yer alır.
+        <Link href="/aydinlatma-metni">aydınlatma metni</Link> sayfasında yer alır.
       </p>
     </PageShell>
   );

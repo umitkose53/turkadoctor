@@ -80,7 +80,7 @@ export default async function ProcedurePage({
   const spec = findSpecialty(p.specialtySlug);
 
   // Bu prosedürü yapan doktorları topla — curated procedure match
-  let docs = sortAlphabetical(doctorsByProcedure(p.slug));
+  const docs = sortAlphabetical(doctorsByProcedure(p.slug));
 
   // 10'dan az ise branş dolduran genel listesinden destekle (curated + DT havuzu)
   if (docs.length < 10) {
@@ -98,7 +98,7 @@ export default async function ProcedurePage({
   }
   // Yine de minimum sınırı garanti et — branş bazlı arama yapamayanlar için olduğu kadar göster
 
-  let cls = sortAlphabetical(clinicsByProcedure(p.slug));
+  const cls = sortAlphabetical(clinicsByProcedure(p.slug));
   if (cls.length < 6) {
     const branchClinics = sortAlphabetical(clinicsBySpecialty(p.specialtySlug));
     const seen = new Set(cls.map((c) => c.slug));

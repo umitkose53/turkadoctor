@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageShell } from "@/components/site/PageShell";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -48,7 +49,7 @@ export default function TibbiDanismaKuruluPage() {
       <h2>Hekim katılım ilanı</h2>
       <p>
         Tıbbi danışma kurulumuza katılmak isteyen hekimler{" "}
-        <a href="/iletisim">iletişim</a> sayfasından bize ulaşabilir.
+        <Link href="/iletisim">iletişim</Link> sayfasından bize ulaşabilir.
       </p>
     </PageShell>
   );

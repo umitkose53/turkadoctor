@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageShell } from "@/components/site/PageShell";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -66,7 +67,7 @@ export default function EditoryelPolitikaPage() {
       <h2>5. Hata düzeltme</h2>
       <p>
         Bir doktor veya klinik kendi profilindeki hataları{" "}
-        <a href="/profili-duzelt">profili düzelt</a> akışı ile bildirebilir.
+        <Link href="/profili-duzelt">profili düzelt</Link> akışı ile bildirebilir.
         Bildirim 24 saat içinde TurkaDoctor editör ekibi tarafından
         değerlendirilir; haklı bulunduğunda profil güncellenir.
       </p>
@@ -76,7 +77,7 @@ export default function EditoryelPolitikaPage() {
         Platformda yer alan tüm kullanıcı yorumları, e-posta doğrulamasından
         geçer ve moderatör onayından sonra yayımlanır. Doktorların yorumlara
         cevap hakkı vardır. Hakaret, iftira veya gerçeğe aykırı içerik
-        gerekçesiyle <a href="/yorum-itiraz">yorum itirazı</a> başvurusu
+        gerekçesiyle <Link href="/yorum-itiraz">yorum itirazı</Link> başvurusu
         yapılabilir; başvurular 24 saat içinde değerlendirilir.
       </p>
 

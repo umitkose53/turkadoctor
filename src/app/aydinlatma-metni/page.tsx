@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageShell } from "@/components/site/PageShell";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -95,7 +96,7 @@ export default function AydinlatmaMetniPage() {
 
       <p>
         Başvurularınızı{" "}
-        <a href="/iletisim">iletişim</a> sayfasındaki KEP veya yazılı başvuru
+        <Link href="/iletisim">iletişim</Link> sayfasındaki KEP veya yazılı başvuru
         kanallarıyla yapabilirsiniz.
       </p>
     </PageShell>

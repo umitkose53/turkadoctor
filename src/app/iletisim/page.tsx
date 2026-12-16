@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageShell } from "@/components/site/PageShell";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -29,15 +30,15 @@ export default function IletisimPage() {
       <h2>Profil sahipliği ve düzeltme</h2>
       <p>
         Bir doktor veya klinik profili sizin adınızaysa{" "}
-        <a href="/profili-talep-et">profili talep et</a> sayfasından
+        <Link href="/profili-talep-et">profili talep et</Link> sayfasından
         başlayabilirsiniz. Mevcut bir profilde düzeltme için{" "}
-        <a href="/profili-duzelt">profili düzelt</a> sayfasını kullanın.
+        <Link href="/profili-duzelt">profili düzelt</Link> sayfasını kullanın.
       </p>
 
       <h2>Yorum itirazları</h2>
       <p>
         Bir yorumun kaldırılması veya itiraz için{" "}
-        <a href="/yorum-itiraz">yorum itirazı</a> sayfasından başvurabilirsiniz.
+        <Link href="/yorum-itiraz">yorum itirazı</Link> sayfasından başvurabilirsiniz.
         İtirazlar 24 saat içinde değerlendirilir.
       </p>
 
