@@ -33,19 +33,23 @@ export async function generateSitemaps(): Promise<{ id: number }[]> {
   return [{ id: CURATED_SHARD_ID }, { id: BLOG_SHARD_ID }];
 }
 
+// Build-time sabit lastModified. Her request'te `new Date()` döndürmek
+// Google'a "her sayfa güncel" diye yalan söyler, güven sinyali bozar.
+// ISR revalidate ile 1 saatte bir yeniden derlenir ama tarih build'e bağlı.
+const BUILD_TIME = new Date();
+
 export default async function sitemap({
   id,
 }: {
   id: Promise<number>;
 }): Promise<MetadataRoute.Sitemap> {
-  const now = new Date();
   // Next.js 16: `id` Promise olarak geliyor (params API uyumluluğu).
   const resolvedId = await id;
   const numId =
     typeof resolvedId === "string" ? parseInt(resolvedId, 10) : resolvedId;
 
-  if (numId === BLOG_SHARD_ID) return blogSitemap(now);
-  return curatedSitemap(now);
+  if (numId === BLOG_SHARD_ID) return blogSitemap(BUILD_TIME);
+  return curatedSitemap(BUILD_TIME);
 }
 
 /** Blog sitemap — Google'a blog yazılarını ayrı sinyal olarak tanıtır. */
