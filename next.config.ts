@@ -25,24 +25,9 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  async headers() {
-    // Cloudflare Free plan Vary'de Accept-Encoding dışında değer varsa
-    // HTML cache etmiyor (cache eligibility reddi). Next.js default:
-    //   Vary: rsc, next-router-state-tree, next-router-prefetch,
-    //         next-router-segment-prefetch, Accept-Encoding
-    //
-    // RSC prefetch'leri zaten `?_rsc=` query param ile ayrışır, CF cache
-    // key'inde query string default dahildir. Yani Vary sadeleştirme
-    // güvenli: her URL + query kombinasyonu ayrı cache entry alır.
-    //
-    // 2026-12-17 (CF cache rule konfigürasyonu sonrası).
-    return [
-      {
-        source: "/:path*",
-        headers: [{ key: "Vary", value: "Accept-Encoding" }],
-      },
-    ];
-  },
+  // Not: Vary header override Next.js config'ta çalışmıyor (RSC Vary
+  // response pipeline'ında internal set ediliyor). Bunun yerine
+  // src/middleware.ts kullanılıyor.
 };
 
 export default nextConfig;
