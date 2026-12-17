@@ -8733,6 +8733,937 @@ Genellikle 4-6 hafta sonrası, postpartum kontrol sonrası. Ebeveynler ortak kar
       },
     ],
   },
+
+  // ═════════════════════════════════════════════════════════════════════════
+  // 2026-12-17 batch — 8 branş seçim rehberi (AI-search optimize format)
+  // Format: TL;DR opening + soru-cevap H2 + karşılaştırma + FAQ
+  // ═════════════════════════════════════════════════════════════════════════
+  {
+    slug: "dermatolog-secimi-rehberi",
+    title: "Dermatolog Seçimi: Cilt, Saç ve Tırnak Uzmanı Değerlendirme",
+    excerpt:
+      "Dermatolog seçerken uzmanlık dalı, kozmetik dermatoloji tedavileri, klinik akreditasyonu ve aranan kriterler.",
+    bodyMd: `**Kısa cevap:** Türkiye'de dermatolog = **deri ve zührevi hastalıkları uzmanı**. 6 yıllık tıp + 4 yıllık uzmanlık eğitimi gerektirir. [TTB sicil doğrulaması](/branslar/dermatoloji), uzmanlık belgesi, Türk Dermatoloji Derneği üyeliği ve klinik SB ruhsatı seçimdeki ana kriterlerdir.
+
+> 📌 Dermatoloji Türkiye'de 2 ana alt-uzmanlık içerir: **medikal dermatoloji** (hastalık tedavisi) ve **kozmetik dermatoloji** ([botoks](/tedaviler/botoks), [dolgu](/tedaviler/dolgu), [lazer epilasyon](/tedaviler/lazer-epilasyon), [mezoterapi](/tedaviler/mezoterapi)).
+
+## Dermatolog Nedir?
+
+Dermatolog, cilt + saç + tırnak hastalıklarını tanı ve tedavi eden hekimdir. Akne, egzama, psoriasis, cilt kanseri taraması, saç dökülmesi değerlendirmesi en yaygın başvuru nedenleridir.
+
+### Dermatolog ≠ "estetisyen hekim"
+
+- **Dermatolog**: 10 yıl tıp eğitimli, hastalık + kozmetik
+- **Estetisyen hekim**: Resmi uzmanlık değil, pratisyen hekim
+
+Kozmetik girişimler için dermatolog veya [plastik cerrah](/branslar/estetik-cerrahi) tercih edin.
+
+## Nasıl Seçilir?
+
+| Kriter | Doğrulama |
+|---|---|
+| **TTB sicil** | Aktif, güncel sicil no — [doktor profilinde](/branslar/dermatoloji) görünür |
+| **Uzmanlık belgesi** | Deri ve Zührevi Hastalıkları uzmanlığı |
+| **Dernek üyeliği** | Türk Dermatoloji Derneği (TDD), uluslararası AAD |
+| **Klinik ruhsatı** | SB ruhsatlı özel klinik veya hastane |
+| **Deneyim alanı** | Medikal mi, kozmetik mi, her iki mi? |
+| **Çoklu kaynak yorum** | Google + Trustpilot sinyali |
+
+## Hangi Durumda Dermatoloğa Gidilir?
+
+- **Akne, egzama, psoriasis** tanı + uzun vade takip
+- **Benign/malign lezyon** değerlendirmesi (ben, kist, cilt kanseri)
+- **Saç dökülmesi** (androgenetik, telogen effluvium, alopesi areata)
+- **Cilt alerjileri, dermatitler**
+- **Mantar, bakteriyel enfeksiyonlar**
+- **Kozmetik işlemler**: [botoks](/tedaviler/botoks), [dolgu](/tedaviler/dolgu), [mezoterapi](/tedaviler/mezoterapi), [lazer epilasyon](/tedaviler/lazer-epilasyon)
+
+## Konsültasyonda Değerlendirme
+
+### Kırmızı bayrak
+
+- "Her hasta için aynı tedavi"
+- "Garantili iyileşme"
+- Lazer/botoks için yetersiz muayene süresi
+- Agresif kozmetik önerme (hastalık tedavisi geçmeden)
+
+### Yeşil işaret
+
+- Detaylı dermatoskopi (büyüteç) muayenesi
+- Hastalık tanısı + tedavi planı yazılı
+- Alternatif seçenekler açıklaması
+- Risk + yan etki şeffaflığı
+- Düzenli kontrol planı
+
+## Sık Sorulan Sorular
+
+### Dermatolog ile estetisyen hekim farkı nedir?
+
+Dermatolog 4 yıllık dermatoloji uzmanlığına sahip hekimdir; cilt hastalığı tanı + tedavi + kozmetik işlem yapar. Estetisyen hekim resmi uzmanlık değildir; pratisyen hekim olarak bazı kozmetik işlem yapabilir.
+
+### Her cilt problemi için dermatolog şart mı?
+
+Basit akne veya kuru cilt için aile hekimi yeterli olabilir. Ancak **inatçı**, **tekrarlayan** veya **hızlı ilerleyen** cilt problemleri için dermatolog değerlendirmesi zorunlu.
+
+### Botoks için dermatolog mu plastik cerrah mı?
+
+Her iki uzmanlık da botoks yapar. Deneyim ve sertifika önemli. [Botoks rehberimizi](/blog/botoks-etki-suresi-yenileme) inceleyin.
+
+### Lazer epilasyon dermatologda mı yapılmalı?
+
+Lazer epilasyon hekim gözetiminde dermatoloji merkezi veya özel merkez ile yapılmalı. Hekimsiz "güzellik salonu" lazerleri **mevzuata aykırı**.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["dermatoloji"],
+    relatedProcedureSlugs: ["botoks", "dolgu", "lazer-epilasyon", "mezoterapi"],
+    sources: [
+      {
+        title: "Türk Dermatoloji Derneği",
+        publisher: "TDD",
+        url: "https://www.turkdermatoloji.org.tr",
+      },
+      {
+        title: "American Academy of Dermatology",
+        publisher: "AAD",
+        url: "https://www.aad.org",
+      },
+      {
+        title: "European Academy of Dermatology and Venereology",
+        publisher: "EADV",
+        url: "https://www.eadv.org",
+      },
+    ],
+  },
+
+  {
+    slug: "ortopedi-doktoru-secimi-rehberi",
+    title: "Ortopedi Doktoru Seçimi: Diz, Omurga, Spor Cerrahisi",
+    excerpt:
+      "Ortopedi ve travmatoloji uzmanı seçerken alt-uzmanlık (diz, omurga, el cerrahisi), operasyon deneyimi ve klinik kriterleri.",
+    bodyMd: `**Kısa cevap:** Ortopedi ve travmatoloji uzmanı, kas-iskelet sistemi hastalıklarını ve travma vakalarını tedavi eden hekimdir. [Alt-uzmanlıklar](/branslar/ortopedi-ve-travmatoloji) (diz, omurga, el, ayak, spor, pediatrik) ihtiyaca göre seçimde belirleyicidir. Uzmanlık + dernek üyeliği + klinik akreditasyonu ana kriterlerdir.
+
+> 📌 Ortopedi ve travmatoloji Türkiye'de 6 yıllık tıp + 5 yıllık uzmanlık eğitimidir. Türk Ortopedi ve Travmatoloji Derneği (TOTBİD) ulusal çatı; uluslararası AAOS, EFORT.
+
+## Ortopedi Alt-Uzmanlıkları
+
+Ortopedi geniş alandır. Her hekim bir veya iki alanda yoğunlaşır.
+
+| Alt-uzmanlık | Tipik tedaviler |
+|---|---|
+| **Diz cerrahisi** | Menisküs, ACL, protez |
+| **Omurga cerrahisi** | Disk hernisi, skolyoz, spondilolistezis |
+| **El cerrahisi** | Karpal tünel, tendon onarımı |
+| **Ayak + ayak bileği** | Halluks valgus, aşil, plantar fasiit |
+| **Spor cerrahisi** | Spor yaralanmaları, artroskopi |
+| **Pediatrik ortopedi** | Doğumsal çıkık, skolyoz, büyüme plaka |
+| **Travma** | Kırık, çıkık cerrahisi |
+| **Onkolojik ortopedi** | Kemik tümörü |
+
+> 💡 **İpucu:** Diz protezi için "genel ortopedist" değil, **"diz cerrahisi uzmanı"** tercih edin. Her hekim her operasyonu aynı yetkinlikle yapmaz.
+
+## Nasıl Seçilir?
+
+### Değerlendirme kriteri
+
+- **TTB sicil** aktif mi?
+- **Uzmanlık belgesi** ortopedi ve travmatoloji
+- **TOTBİD üyeliği** standart; alt-dal dernekleri (TUSYAD, Omurga Derneği) bonus
+- **Yıllık operasyon volume** — düzenli pratik
+- **Hastane / klinik akreditasyonu** — JCI, ISO 9001, SB ruhsatı
+- **Komplikasyon oranı** şeffaflığı
+
+### Pre-op standart
+
+- **Görüntüleme** (röntgen, MR, BT)
+- **Fonksiyonel değerlendirme**
+- **Konservatif tedavi alternatifleri** (fizik tedavi, ilaç, enjeksiyon)
+- Cerrahi **son çare mi**?
+
+## Ne Zaman Ortopedi Doktoru Değil Fizik Tedavi?
+
+| Durum | İlk seçenek |
+|---|---|
+| Akut kırık / çıkık | Ortopedi (acil) |
+| Diz ağrısı (travma yok) | Fizik tedavi değerlendirme |
+| Disk hernisi (ilk 6 hafta) | Fizik tedavi + nöroloji |
+| Omuz rotator cuff | Fizik tedavi 6 hafta → sonra ortopedi |
+| Tendon yırtığı (tam) | Ortopedi (cerrahi) |
+| Artroz (erken-orta) | Fizik tedavi + romatoloji |
+| Gelişmiş artroz | Ortopedi (protez) |
+
+## Konsültasyon Kırmızı Bayraklar
+
+- Direkt "ameliyat gerekli" (konservatif değerlendirme yok)
+- Pahalı görüntüleme (MR) hemen istek
+- "Garantili iyileşme" vaadi
+- İkinci görüş önerilmez diyor
+- Alternatif tedavi açıklaması yok
+
+## Sık Sorulan Sorular
+
+### Diz ağrısı için hangi doktor?
+
+Travma yoksa önce aile hekimi veya **fizik tedavi**. Konservatif tedavi 6 hafta sonuç vermediyse ortopedi.
+
+### Omurga ameliyatı için beyin cerrahı mı ortopedi mi?
+
+Türkiye'de her iki uzmanlık omurga cerrahisi yapar. **Omurga alt-uzmanlığı** olan hekim tercih edin, branş adı ikincil.
+
+### Robotik diz protezi her hastanede var mı?
+
+Hayır. ROSA, MAKO gibi robotik sistemler sınırlı sayıda merkezde. Tercih ederseniz klinik seçiminde kontrol edin.
+
+### Ortopedide ikinci görüş gerekli mi?
+
+Özellikle cerrahi karar için **evet**. İki hekimin planını karşılaştırın.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["ortopedi-ve-travmatoloji", "fizik-tedavi"],
+    sources: [
+      {
+        title: "Türk Ortopedi ve Travmatoloji Birliği Derneği",
+        publisher: "TOTBİD",
+        url: "https://www.totbid.org.tr",
+      },
+      {
+        title: "American Academy of Orthopaedic Surgeons",
+        publisher: "AAOS",
+        url: "https://www.aaos.org",
+      },
+      {
+        title: "EFORT European Federation of National Associations of Orthopaedics",
+        publisher: "EFORT",
+        url: "https://www.efort.org",
+      },
+    ],
+  },
+
+  {
+    slug: "kardiyolog-secimi-kalp-sagligi-rehberi",
+    title: "Kardiyolog Seçimi: Kalp Sağlığı ve Doktor Değerlendirme",
+    excerpt:
+      "Kardiyolog seçerken girişimsel kardiyoloji, kalp yetmezliği, aritmi gibi alt-uzmanlıklar ve klinik akreditasyonu kriterleri.",
+    bodyMd: `**Kısa cevap:** Kardiyolog = kalp ve damar hastalıkları uzmanı. İç hastalıkları + 3 yıllık kardiyoloji uzmanlığı. Rutin EKG'den anjiyografiye, stentten pacemaker implantasyonuna geniş alan. [Alt-uzmanlıkları](/branslar/kardiyoloji) ihtiyaca göre seçimi belirler.
+
+> 📌 Kardiyoloji Türkiye'de iç hastalıkları temelli uzmanlıktır: 6 yıl tıp + 5 yıl iç hastalıkları + 3 yıl kardiyoloji alt-uzmanlık. Türk Kardiyoloji Derneği (TKD) ulusal çatı.
+
+## Kardiyoloji Alt-Uzmanlıkları
+
+| Alt-dal | Tipik vaka |
+|---|---|
+| **Girişimsel kardiyoloji** | Koroner anjiyografi, stent, balon |
+| **Elektrofizyoloji** | Aritmi, pacemaker, ICD, ablasyon |
+| **Kalp yetmezliği** | Kronik kalp yetmezliği, transplant |
+| **Preventif kardiyoloji** | Risk değerlendirme, kolesterol yönetimi |
+| **Pediatrik kardiyoloji** | Çocuk kalp hastalığı |
+| **Kalp görüntüleme** | Ekokardiyografi, kardiyak MR |
+
+## Nasıl Seçilir?
+
+### Değerlendirme kriteri
+
+- **TTB sicil** aktif
+- **Kardiyoloji uzmanlık belgesi** (alt-uzmanlık ihtiyaca göre)
+- **TKD üyeliği** standart; uluslararası ESC, AHA bonus
+- **Hastane kardiyoloji ünitesi standardı** — kateter lab, yoğun bakım
+- **24/7 primer PCI** erişimi (acil kardiyoloji için kritik)
+
+### Pre-op / pre-girişim standart
+
+- Detaylı **anamnez** + fizik muayene
+- **EKG, ekokardiyografi, kan testleri**
+- Risk skorlaması (CHADS-VASc, TIMI vs)
+- **Konservatif tedavi alternatifleri** öncelikli
+- Cerrahi/girişim son çare değerlendirmesi
+
+## Hangi Belirti Kardiyoloğa Gider?
+
+| Belirti | Aciliyet |
+|---|---|
+| Göğüs ağrısı (efor ile) | Elektif (planlı) |
+| Çarpıntı, aritmi hissi | Elektif |
+| Nefes darlığı, yorgunluk | Elektif |
+| Bacaklarda şişlik | Elektif |
+| Bayılma (senkop) | Acil değerlendirme |
+| **Akut göğüs ağrısı + ter + bulantı** | **112 — Acil** |
+
+## Düzenli Kontrol Kimler İçin?
+
+- Aile öyküsü (anne/baba kalp hastalığı 55 yaş altı)
+- Yüksek kolesterol, diyabet, hipertansiyon
+- Sigara içiciler
+- 40+ yaş erkek, 50+ yaş kadın
+- Önceki kalp olayı
+
+## Girişimsel Kardiyoloji Soruları
+
+### Stent tartışması
+
+- **Elektif stent** her tıkanıklıkta gerekli değil
+- **Medikal tedavi** alternatifi değerlendirilmeli
+- **ISCHEMIA çalışması** (2019) elektif stent + medikal tedavi vs yalnız medikal karşılaştırmasında mortalite farkı göstermedi stabil hastalarda
+- Hekim size "neden şimdi" diye gerekçe açıklamalı
+
+### Akut miyokart enfarktüsü
+
+- **Primer PCI** (acil stent) altın standart
+- 90 dk içinde door-to-balloon
+- Hastane 24/7 PCI kapasitesine sahip olmalı
+
+## Sık Sorulan Sorular
+
+### Kalp için ilk doktor kim?
+
+Belirti akut değilse önce **aile hekimi** veya **iç hastalıkları**. Yüksek risk varsa direkt kardiyoloji.
+
+### Kolesterol yüksek — her hasta statine başlamalı mı?
+
+Hayır. ESC/AHA guideline'larına göre risk skorlaması (ASCVD, SCORE) ile belirlenir. Hekim bireysel değerlendirme yapmalı.
+
+### "Kalp temizleme" ne demek?
+
+Halk arasında koroner stent / bypass. Her hasta için gerekli değil. **Guideline eşik değerlerine göre** karar verilir.
+
+### EKG her yıl çekilmeli mi?
+
+Belirti yoksa her yıl şart değil. Risk profiline göre hekim karar verir. Düzenli kontrol kan testleri (lipid, şeker) daha öncelikli.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["kardiyoloji", "ic-hastaliklari"],
+    sources: [
+      {
+        title: "Türk Kardiyoloji Derneği",
+        publisher: "TKD",
+        url: "https://tkd.org.tr",
+      },
+      {
+        title: "European Society of Cardiology Guidelines",
+        publisher: "ESC",
+        url: "https://www.escardio.org",
+      },
+      {
+        title: "American Heart Association Guidelines",
+        publisher: "AHA",
+        url: "https://www.heart.org",
+      },
+    ],
+  },
+
+  {
+    slug: "psikiyatrist-psikolog-secimi-fark",
+    title: "Psikiyatrist ve Psikolog Seçimi: Fark, Rol ve Ne Zaman Kim?",
+    excerpt:
+      "Psikiyatrist ve psikolog farkı, hangi durumda hangisine gidilmeli, ilaç reçete yetkisi, terapi türleri ve seçim kriterleri.",
+    bodyMd: `**Kısa cevap:** **Psikiyatrist** = hekim (ilaç reçete yazabilir). **Psikolog** = ruh sağlığı uzmanı (ilaç yazmaz, terapi yapar). Depresyon, anksiyete, uykusuzluk gibi durumlar için ilk adım ikisinden biri olabilir — ihtiyaca göre seçim değişir.
+
+> 📌 Türkiye'de psikiyatri 4 yıllık uzmanlık; psikoloji 4 yıllık lisans + (klinik için) yüksek lisans. [TurkaDoctor psikiyatri branşı](/branslar/psikiyatri) ve [psikoloji branşı](/branslar/psikoloji) altında ayrı dizinler.
+
+## Psikiyatrist vs Psikolog Farkı
+
+| Boyut | Psikiyatrist | Psikolog |
+|---|---|---|
+| **Eğitim** | 6 yıl tıp + 4 yıl psikiyatri uzmanlık | 4 yıl psikoloji lisans + yüksek lisans (klinik için) |
+| **Ünvan** | Dr. / Uzm. Dr. | Psk. / Uzm. Psk. / Klinik Psk. |
+| **İlaç reçete** | ✓ | ✗ |
+| **Tanı koyma** | ✓ (tıbbi) | ✓ (psikolojik test) |
+| **Terapi** | Bazı ekoller (CBT, psikodinamik vb) | Birincil görev |
+| **Hastane konsültasyon** | ✓ | Sınırlı |
+| **SGK** | ✓ | Sınırlı (devlet hastanesi bünyesinde) |
+
+## Ne Zaman Psikiyatrist?
+
+- İlaç tedavisi gerekebilecek durumlar: **majör depresyon**, **bipolar**, **şizofreni**, **OKB**, **panik bozukluk** şiddetli
+- Önceki ilaç tedavisi değerlendirme
+- Diğer branşlardan konsültasyon (örn. nöroloji ile iş birliği)
+- **Hastane yatışı** değerlendirmesi
+- Intihar düşüncesi varsa **acil psikiyatri**
+
+## Ne Zaman Psikolog?
+
+- Terapi odaklı ihtiyaç (bilişsel davranışçı, EMDR, şema terapi, psikodinamik)
+- **İlişki, aile, iş sorunları** danışmanlık
+- **Hafif-orta anksiyete, depresyon**
+- **Trauma** işleme
+- Çift veya aile terapisi
+- Gelişimsel değerlendirme (çocuk psikologu)
+
+## Her İkisi Birlikte?
+
+Çoğu durumda **en etkili yaklaşım**: Psikiyatrist ilaç + Psikolog terapi. "Combined treatment" uluslararası guideline'larda majör depresyon ve diğer birçok durumda gold standard.
+
+## Nasıl Seçilir?
+
+### Psikiyatrist için
+
+- **TTB sicil** aktif
+- Psikiyatri uzmanlık belgesi (4 yıl)
+- Türk Psikiyatri Derneği (TPD) üyeliği
+- Alt-dal: pediatrik psikiyatri, bağımlılık, yaşlılık psikiyatrisi
+- İlk görüşmede detaylı anamnez (en az 45 dk)
+
+### Psikolog için
+
+- Klinik psikoloji **yüksek lisans** şart (sadece lisans yeterli değil)
+- Türk Psikologlar Derneği (TPsD) üyeliği
+- **Terapi ekolü** — CBT, EMDR, şema, psikodinamik...
+- Süpervizyon aldığı deneyim
+- Kendi kişisel terapi deneyimi (ileri düzey psikolog için standart)
+
+## İlk Görüşmede Değerlendirme
+
+### Yeşil işaret
+
+- Size yeterli zaman ayırır
+- Yargısız, empatik
+- Terapi planı + beklentileri açıklar
+- Sınırlar ve gizlilik ilkesi
+- Ücretlendirme şeffaf
+
+### Kırmızı bayrak
+
+- Hemen tanı koyup etiketleme
+- Garanti vaat etme
+- Sosyal medyada hastaları açıkça paylaşma
+- Çok kısa görüşme (10-15 dk)
+- "Herkese aynı yöntem"
+
+## Sık Sorulan Sorular
+
+### Online terapi güvenli mi?
+
+Evet, lisanslı hekim/psikolog ile. Pandemi sonrası yaygınlaştı; etkinliği yüz-yüze ile karşılaştırılabilir. Gizlilik ve teknik standart önemli.
+
+### İlaç bağımlılık yapar mı?
+
+**Antidepresan bağımlılık yapmaz**, ancak ani kesilme yan etki yapabilir (SSRI discontinuation). Benzodiazepin (Xanax, Rivotril) uzun kullanımda bağımlılık riski taşır — bu yüzden psikiyatrist gözetimli kullanım şart.
+
+### Kaç seans terapi yeterli?
+
+Değişir. CBT için **8-20 seans** tipiktir; majör depresyon için **16-20 seans**. Psikodinamik terapi daha uzun. Hedef + ilerlemeye göre değerlendirilir.
+
+### SGK psikolog seansı karşılar mı?
+
+Özel psikolog seansları **SGK kapsam dışıdır**. Devlet hastanesi + üniversite hastanesi bünyesindeki psikologlar SGK karşılar.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["psikiyatri", "psikoloji"],
+    sources: [
+      {
+        title: "Türkiye Psikiyatri Derneği",
+        publisher: "TPD",
+        url: "https://psikiyatri.org.tr",
+      },
+      {
+        title: "Türk Psikologlar Derneği",
+        publisher: "TPsD",
+        url: "https://psikolog.org.tr",
+      },
+      {
+        title: "WHO Mental Health Guidelines",
+        publisher: "World Health Organization",
+        url: "https://www.who.int",
+      },
+    ],
+  },
+
+  {
+    slug: "cocuk-doktoru-pediatri-secimi-rehberi",
+    title: "Çocuk Doktoru (Pediatri) Seçimi: Rutin Kontrol ve Hastalık",
+    excerpt:
+      "Pediatri uzmanı seçerken alt-uzmanlıklar, aşı takvimi, gelişim takibi, acil yaklaşım ve klinik değerlendirme kriterleri.",
+    bodyMd: `**Kısa cevap:** Çocuk doktoru (pediatrist) = 0-18 yaş çocuk sağlığı uzmanı. 6 yıl tıp + 4 yıl pediatri uzmanlığı. Rutin aşı/gelişim takibi + akut hastalık tedavisi + kronik hastalık yönetimi yapar. [Alt-uzmanlıklar](/branslar/cocuk-hastaliklari) (pediatrik kardiyoloji, nöroloji, hematoloji vs) ihtiyaca göre sevk.
+
+> 📌 Pediatri geniş alan. Çoğu pediatrist genel pediatri yapar. Kronik hastalık varsa alt-uzmanlık sevkinde işbirliği.
+
+## Çocuk Doktoru Ne Zaman?
+
+| Durum | Yaklaşım |
+|---|---|
+| Doğum sonrası | 1. hafta, 1. ay, 2., 4., 6., 9., 12. ay — rutin |
+| **Aşı takvimi** | Pediatri takip, aile hekimi de yeterli |
+| **Ateş + semptom** | Pediatri konsültasyonu |
+| **Gelişim takibi** | 6 ayda bir |
+| **Okul çağı rutin** | Yılda 1 |
+| **Ergenlik dönemi** | Yılda 1 + ihtiyaca göre |
+| **Kronik hastalık** | Pediatrik alt-uzmanlık |
+
+## Nasıl Seçilir?
+
+### Değerlendirme kriteri
+
+- **TTB sicil** aktif
+- **Pediatri uzmanlık belgesi** (4 yıl)
+- Türk Milli Pediatri Derneği (TMPD) üyeliği
+- **Deneyim alanı** — yenidoğan, büyüme-gelişim, alerji, akut vs
+- **Muayene yaklaşımı** — çocuk dostu, sabırlı
+- **Aile iletişimi** — ebeveyni yargılamadan rehberlik
+
+### Konsültasyon yaklaşımı
+
+- Yeterli muayene süresi (15-20 dk minimum)
+- **Fizik muayene detaylı** (çocuğu yavaşça, oyuncakla)
+- **Ebeveyn kaygılarına yer verme**
+- **Antibiyotik reçetesi şart olmayan** durumlarda kullanmama (viral enfeksiyonlar)
+- Aile içi iletişim rehberliği
+
+> ⚠️ **Kırmızı bayrak:** "Her ateşe antibiyotik" veya "her burun akıntısına şurup" yaklaşımı — overprescribe göstergesi. [AAP](https://www.aap.org) ve TMPD guideline'ları buna karşı.
+
+## Pediatri Alt-Uzmanlıkları
+
+Kronik hastalık varsa alt-uzmanlık sevk edilir:
+
+- **Pediatrik kardiyoloji** — doğumsal kalp hastalığı
+- **Pediatrik nöroloji** — epilepsi, gelişim gecikmesi
+- **Pediatrik endokrinoloji** — diyabet, büyüme hormonu
+- **Pediatrik hematoloji/onkoloji** — kan + kanser
+- **Pediatrik gastroenteroloji** — beslenme, ishal, karın ağrısı
+- **Pediatrik nefroloji** — böbrek hastalığı
+- **Pediatrik alerji** — astım, besin alerjisi
+- **Yenidoğan** — prematüre, NICU
+
+## Aşı Takvimi Rehberliği
+
+Türkiye'de T.C. Sağlık Bakanlığı tarafından belirlenen **ulusal aşı takvimi** standarttır:
+
+- Hepatit B, BCG, DaBT-İPA-Hib, OPA, KKK, Su çiçeği, Hepatit A, HPV (12 yaş)
+- Opsiyonel aşılar (Rotavirus, Meningokok konjuge, İnfluenza yıllık)
+
+Doktor size takvimi hatırlatmalı ve aile hekimi ile koordine olmalı.
+
+## Çocuk Acil Durum — 112
+
+Aşağıdakilerden biri varsa **112 arayın**:
+
+- 3 aylıktan küçükte 38°C ateş
+- Nefes alamama, morluk
+- Fontanel (bıngıldak) içeri çökme / şişme
+- Dehidratasyon (idrar azalması, dudak çatlaması)
+- Konvülsiyon (havale, nöbet)
+- Bilinç bulanıklığı
+- Peteşi (kanama noktaları) + ateş
+
+## Sık Sorulan Sorular
+
+### Aile hekimi mi pediatri mi?
+
+Rutin sağlıklı çocuk takibi için **aile hekimi yeterli**. Spesifik pediatri konusu (gelişim gecikmesi, kronik hastalık) için **pediatri uzmanı**.
+
+### Her ateşte doktora gitmek gerekli mi?
+
+Hayır. 3 ay üzeri + genel durum iyi + uyarıcı belirti yoksa evde takip yeterli. 3 aydan küçük bebek + ateş = **her zaman hekim**.
+
+### Antibiyotik ne zaman verilmez?
+
+Viral enfeksiyonlarda (çoğu üst solunum yolu, viral gastroenterit) antibiyotik **etkisizdir** ve zararlıdır. Bakteriyel enfeksiyon kanıtı varsa verilir.
+
+### Çocukta aşı yan etkisi?
+
+Hafif ateş + enjeksiyon yerinde kızarıklık yaygın ve normaldir. Şiddetli alerjik reaksiyon çok nadir. Aşı takvimi kesinlikle uyulmalı.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["cocuk-hastaliklari"],
+    sources: [
+      {
+        title: "Türk Milli Pediatri Derneği",
+        publisher: "TMPD",
+        url: "https://www.millipediatri.org.tr",
+      },
+      {
+        title: "American Academy of Pediatrics",
+        publisher: "AAP",
+        url: "https://www.aap.org",
+      },
+      {
+        title: "T.C. Sağlık Bakanlığı Ulusal Aşı Takvimi",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://asi.saglik.gov.tr",
+      },
+    ],
+  },
+
+  {
+    slug: "kbb-uzmani-secimi-rehberi",
+    title: "KBB Uzmanı Seçimi: Burun Tıkanıklığı, Sinüzit, İşitme",
+    excerpt:
+      "Kulak Burun Boğaz uzmanı seçerken alt-uzmanlıklar (rinoloji, otoloji), operasyon deneyimi ve klinik değerlendirme kriterleri.",
+    bodyMd: `**Kısa cevap:** KBB (Kulak Burun Boğaz) uzmanı = kulak, burun, boğaz, baş-boyun bölgesi hastalıklarının tanı ve cerrahi tedavisi uzmanı. 6 yıl tıp + 4-5 yıl KBB uzmanlığı. [Alt-uzmanlıklar](/branslar/kbb) (rinoloji, otoloji, baş-boyun cerrahisi) var — ihtiyaca göre seçim değişir.
+
+> 📌 KBB cerrahi branştır. Rinoplasti dahil estetik+fonksiyonel burun cerrahisi hem KBB hem [estetik cerrahi](/branslar/estetik-cerrahi) tarafından yapılabilir.
+
+## KBB Alt-Uzmanlıkları
+
+| Alt-dal | Tipik vaka |
+|---|---|
+| **Rinoloji** | Burun tıkanıklığı, sinüzit, rinoplasti |
+| **Otoloji** | İşitme kaybı, kulak çınlaması, Meniere |
+| **Baş-boyun cerrahisi** | Tiroid, tükürük bezi, lenf bezi |
+| **Pediatrik KBB** | Çocuk adenoid, kulak tüpü |
+| **Larengoloji** | Ses kısıklığı, vokal kord |
+| **Onkoloji** | Baş-boyun kanseri |
+
+## Nasıl Seçilir?
+
+### Değerlendirme kriteri
+
+- **TTB sicil** aktif
+- **KBB uzmanlık belgesi**
+- **Türk KBB ve BBC Derneği (KBBBBC)** üyeliği
+- **Hastane / klinik ruhsatı** + endoskopi, odyometri ekipmanı
+- **Alt-uzmanlık deneyimi** (örn. rinoplasti için rinoloji)
+
+### Pre-op standart
+
+- Detaylı **endoskopik muayene**
+- **Odyometri** (işitme vakası)
+- **BT/MR** (kompleks vakalarda)
+- **Alternatif konservatif tedavi** değerlendirme
+
+## Rinoplasti — KBB mi Plastik Cerrah mı?
+
+Her iki uzmanlık da rinoplasti yapar. Fark:
+
+| Boyut | KBB Rinoloji | Plastik Cerrah |
+|---|---|---|
+| **Fonksiyonel düzeltme** (tıkanıklık, septum) | ✓✓ | ✓ |
+| **Pür estetik** | ✓ | ✓✓ |
+| **Kombine (fonksiyon + estetik)** | ✓✓ | ✓✓ |
+| **Revizyon rinoplasti** | ✓✓ | ✓✓ |
+
+> 💡 **İpucu:** Burun tıkanıklığı + şekil değişikliği kombinasyon için KBB rinoloji sıklıkla tercih edilir. Pür estetik için [plastik cerrah](/blog/estetik-cerrah-secimi-rehberi) ya da KBB fark etmez. Deneyim belirleyici.
+
+## Hangi Belirti KBB'ye Götürür?
+
+| Belirti | Aciliyet |
+|---|---|
+| Sürekli burun tıkanıklığı | Elektif |
+| 2 hafta + süren sinüzit | Elektif |
+| Yeni başlayan ses kısıklığı (2 hafta+) | Değerlendirme şart |
+| İşitme kaybı, kulak çınlaması | Elektif |
+| Boyun kitlesi | Hızlı değerlendirme |
+| **Ani işitme kaybı** | Acil — 24 saat içinde KBB |
+| **Burundan sürekli kanama** | Acil |
+| Yutkunma güçlüğü (2 hafta+) | Değerlendirme şart |
+
+## Konsültasyon Kırmızı Bayraklar
+
+- Hızlı "ameliyat gerekli" (konservatif tedavi değerlendirmesi yok)
+- Yetersiz endoskopi muayenesi
+- "Her hasta için aynı teknik"
+- Alternatif açıklaması yok
+
+## Sık Sorulan Sorular
+
+### Sinüzit için antibiyotik şart mı?
+
+Hayır. **Akut viral sinüzit** antibiyotik gerektirmez. Bakteriyel sinüzit (10+ gün belirti, pürülan akıntı, ateş) için antibiyotik. Kronik sinüzit farklı yaklaşım.
+
+### Çocukta geniz eti (adenoid) ameliyatı?
+
+Uyku apnesi, kronik kulak enfeksiyonu, nazal tıkanıklık varsa evet. Her geniz eti ameliyat gerektirmez — pediatrik KBB değerlendirme şart.
+
+### İşitme cihazı ne zaman?
+
+Odyometri sonucu + hastanın günlük yaşam etkilenmesi. KBB değerlendirmesi + odyolog işbirliği.
+
+### Rinoplasti sonrası ne zaman eski haline döner?
+
+Final sonuç 12-18 ayda. [Rinoplasti iyileşme rehberimiz](/blog/rinoplasti-iyilesme-sureci-haftalar) detay sağlar.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["kbb"],
+    relatedProcedureSlugs: ["rinoplasti"],
+    sources: [
+      {
+        title: "Türk KBB ve Baş Boyun Cerrahisi Derneği",
+        publisher: "KBBBBC",
+        url: "https://www.kbb.org.tr",
+      },
+      {
+        title: "American Academy of Otolaryngology-HNS",
+        publisher: "AAO-HNS",
+        url: "https://www.entnet.org",
+      },
+      {
+        title: "European Position Paper on Rhinosinusitis",
+        publisher: "EPOS",
+        url: "https://epos2020.com",
+      },
+    ],
+  },
+
+  {
+    slug: "diyetisyen-secimi-online-yuzyuze",
+    title: "Diyetisyen Seçimi: Online ve Yüz Yüze, Değerlendirme Kriterleri",
+    excerpt:
+      "Diyetisyen seçerken lisans + uzmanlık, SGK karşılama, online danışmanlık ve değerlendirme ipuçları.",
+    bodyMd: `**Kısa cevap:** Diyetisyen = Beslenme ve Diyetetik lisans mezunu (4 yıl). Hekim değildir; ancak **yetkili** beslenme uzmanıdır. Türkiye'de diyetisyenlik Resmi Gazete'de düzenlenmiştir. [TurkaDoctor diyetisyen dizini](/branslar/diyetisyen) alfabetik.
+
+> 📌 "Beslenme danışmanı" veya "fitness koçu" diyetisyen değildir. Diyetisyen olmak için **Beslenme ve Diyetetik bölümü lisansı + Sağlık Bakanlığı kaydı** şart.
+
+## Diyetisyen vs Beslenme Danışmanı
+
+| Boyut | Diyetisyen | Beslenme Danışmanı |
+|---|---|---|
+| **Eğitim** | 4 yıl B&D lisans | Sertifika / online kurs |
+| **SB kaydı** | ✓ (zorunlu) | ✗ |
+| **Hastalık tedavi diyeti** | ✓ (diyabet, böbrek, karaciğer, kanser) | ✗ (yasa dışı) |
+| **Klinik ortamda çalışma** | ✓ (hastane, poliklinik) | ✗ |
+| **SGK kapsamı** | Devlet hastanesinde ✓ | ✗ |
+
+## Hangi Durumda Diyetisyen?
+
+| Durum | Öncelik |
+|---|---|
+| Kilo verme/alma | Diyetisyen |
+| **Diyabet, böbrek, karaciğer diyeti** | **Diyetisyen zorunlu** |
+| **Çölyak, gluten intoleransı** | Diyetisyen |
+| Yemek yeme bozuklukları (anoreksiya, bulimia) | Diyetisyen + psikiyatri |
+| **Hamilelik beslenmesi** | Diyetisyen + kadın doğum |
+| **Bebek beslenmesi** | Diyetisyen + pediatri |
+| Sporcu beslenmesi | Sporcu diyetisyeni |
+| Bariatrik cerrahi öncesi + sonrası | Bariatrik ekip diyetisyeni |
+
+## Nasıl Seçilir?
+
+### Değerlendirme kriteri
+
+- **Beslenme ve Diyetetik lisans** diploması
+- **Sağlık Bakanlığı tescil numarası**
+- Türkiye Diyetisyenler Derneği (TDD) üyeliği
+- **Alt-uzmanlık** (klinik, pediatrik, sporcu, bariatrik, yeme bozuklukları)
+- **Yüksek lisans / doktora** bonus
+
+### Kırmızı bayrak
+
+- Hemen "size özel plan" garantisi
+- Herkes için **aynı diyet listesi**
+- Tartışmasız kilo kaybı vaadi
+- Supplements / ürün satışı ön planda
+- Tartı dışı değerlendirme yok
+
+### Yeşil işaret
+
+- Detaylı **anamnez** (hastalık öyküsü, ilaç, aile öyküsü)
+- **Antropometrik ölçüm** (ağırlık, boy, yağ oranı, BMI)
+- **Lab test değerlendirme** (vitamin, hormon, kolesterol)
+- Yaşam tarzı + hedef kişiselleştirme
+- **Düzenli takip** (haftalık / iki haftada bir)
+
+## Online vs Yüz Yüze
+
+### Online danışmanlık
+
+- **Avantaj**: zaman + ulaşım tasarruf, geniş diyetisyen seçimi
+- **Dezavantaj**: antropometrik ölçüm öz-rapor
+- **Uygun durum**: kilo kontrolü, genel beslenme
+
+### Yüz yüze danışmanlık
+
+- **Avantaj**: fiziksel ölçüm, lab test birlikte değerlendirme
+- **Uygun durum**: kompleks hastalık, çocuk, yaşlı, yeme bozukluğu
+
+## Konsültasyon Öncesi Hazırlık
+
+- Son 3 gün beslenme kaydı (yediklerinizi not alın)
+- Mevcut lab test sonuçlar
+- İlaç listesi
+- Hedefiniz (kilo, hastalık yönetimi, performans)
+- Genel sağlık durumu
+
+## Sık Sorulan Sorular
+
+### Diyetisyen ilaç yazar mı?
+
+Hayır. Diyetisyen **ilaç reçete etmez**. Vitamin/mineral önerebilir ancak reçete için hekim gerekir.
+
+### Diyetisyen kan tahlili ister mi?
+
+Bazı durumlarda gerekli olabilir (diyabet, kolesterol, vitamin D, B12 vs). Ancak testleri **hekim** ister. Diyetisyen size "bu testleri yaptırın" diyebilir.
+
+### Ketojenik, aralıklı oruç gibi popüler diyetler güvenli mi?
+
+Bireysel değerlendirme şart. Bazı hastalıklarda kontrendike (diyabet tip 1, gebelikte, çocukta). Diyetisyen rehberliği olmadan uzun süreli özel diyetler riskli.
+
+### Her hasta için aynı diyet listesi verilir mi?
+
+**Hayır — doğru diyetisyen kişiselleştirir.** "5000 kişiye verilen aynı liste" yaklaşımı gerçek diyetetik pratiği değildir.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["diyetisyen"],
+    sources: [
+      {
+        title: "Türkiye Diyetisyenler Derneği",
+        publisher: "TDD",
+        url: "https://www.tdd.org.tr",
+      },
+      {
+        title: "Beslenme ve Diyetetik Lisans Yönetmeliği",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.resmigazete.gov.tr",
+      },
+      {
+        title: "Academy of Nutrition and Dietetics",
+        publisher: "AND",
+        url: "https://www.eatright.org",
+      },
+    ],
+  },
+
+  {
+    slug: "fizik-tedavi-fizyoterapist-fark-rehberi",
+    title: "Fizik Tedavi Uzmanı ve Fizyoterapist Farkı, Ne Zaman Kim?",
+    excerpt:
+      "Fizik tedavi ve rehabilitasyon uzmanı (FTR) ile fizyoterapist arasındaki fark, hangisi hangi durumda, seçim kriterleri.",
+    bodyMd: `**Kısa cevap:** **Fizik tedavi uzmanı (FTR)** = hekim (ilaç + enjeksiyon + reçete). **Fizyoterapist** = terapi uygulayıcı (egzersiz + manuel + cihaz). Türkiye'de ikisi birlikte çalışır. [FTR dizini](/branslar/fizik-tedavi) alfabetik.
+
+> 📌 Yaygın karışıklık: "Fizyoterapist" **hekim değildir** (ancak yetki belgelidir); "Fizik tedavi uzmanı" **hekimdir** ve ilaç reçete yazar.
+
+## FTR Uzmanı vs Fizyoterapist Farkı
+
+| Boyut | Fizik Tedavi Uzmanı (FTR) | Fizyoterapist |
+|---|---|---|
+| **Eğitim** | 6 yıl tıp + 4 yıl FTR uzmanlık | 4 yıl fizyoterapi lisans |
+| **Hekim mi?** | ✓ | ✗ (sağlık meslek mensubu) |
+| **İlaç reçete** | ✓ | ✗ |
+| **Enjeksiyon (intra-artiküler, PRP, kortizon)** | ✓ | ✗ |
+| **Tanı koyma + görüntüleme isteme** | ✓ | ✗ (sınırlı) |
+| **Manuel terapi** | ✓ (sınırlı) | ✓ (temel görev) |
+| **Egzersiz programı** | ✓ | ✓ (temel görev) |
+| **Elektroterapi cihaz** | Yönetir | Uygular |
+
+## Pratik Akış
+
+1. **FTR uzmanı** tanı koyar + plan yazar (ilaç, enjeksiyon gerekiyorsa yapar)
+2. **Fizyoterapist** planı uygular (egzersiz, manuel, cihaz)
+3. Birlikte takip ederler
+
+## Hangi Durumda FTR Uzmanı?
+
+- **Yeni başlayan** kas-iskelet ağrısı (bel, boyun, omuz, diz)
+- **Tanı net değilse**
+- **İlaç tedavisi** gerekebilecek durumlar
+- **Enjeksiyon** (PRP, kortizon, viscosupplementation)
+- **Osteoporoz, fibromiyalji** gibi sistemik hastalıklar
+- **Felç sonrası** rehabilitasyon başlangıcı
+
+## Hangi Durumda Fizyoterapist?
+
+- **FTR / ortopedi değerlendirmesi** yapılmış
+- Egzersiz programı uygulama
+- **Manuel terapi, masaj, germe**
+- Spor rehabilitasyonu
+- Nörolojik rehabilitasyon uygulama
+- **Ev egzersiz programı** rehberlik
+
+## Nasıl Seçilir?
+
+### FTR Uzmanı için
+
+- **TTB sicil** aktif
+- **FTR uzmanlık belgesi** (4 yıl)
+- Türk Fiziksel Tıp ve Rehabilitasyon Derneği (TFTRD) üyeliği
+- **Alt-ilgi alanı** (spor, nörolojik, ağrı, osteoporoz vs)
+- Enjeksiyon deneyimi (uygulayacaksa)
+
+### Fizyoterapist için
+
+- **Fizyoterapi ve Rehabilitasyon lisansı** (4 yıl)
+- Sağlık Bakanlığı tescil
+- Türkiye Fizyoterapistler Derneği (TFD) üyeliği
+- **Uzmanlık alanı** (ortopedik, nörolojik, pediatrik, pelvik taban, spor)
+- Yüksek lisans / doktora bonus
+
+## Konsültasyon Kırmızı Bayraklar
+
+- **Fizyoterapist "ilaç yazdırın" diyor** — yetki ihlal
+- Hemen cihaza bağlama (TENS, ultrason) muayene minimum
+- "10 seans garantili iyileşme"
+- Aktif egzersiz yerine sadece pasif cihaz
+
+> ⚠️ **Dikkat:** Hastalık tanısı + tedavi planı **hekimin** yetkisindedir. "Fizyoterapi kliniği" tedavisiz direkt başlıyorsa, bir **hekim değerlendirmesi** mutlaka yapılmış olmalı.
+
+## Sık Sorulan Sorular
+
+### Bel ağrısı için önce kimse gidilir?
+
+Akut (2 hafta altı) bel ağrısı için aile hekimi + konservatif yaklaşım yeterli. Uzadıysa veya kırmızı bayrak varsa (gece ağrısı, kilo kaybı, radyülopati) → FTR / ortopedi / nöroloji.
+
+### "Fizyoterapi" diye ad veren bazı yerler yetkili mi?
+
+Türkiye'de fizyoterapi hizmeti **ancak FTR uzmanı hekim** gözetiminde veya **lisanslı fizyoterapist** tarafından verilir. SB tescili olmayan "masaj + manyetik yatak" yerleri yetkisizdir.
+
+### Masörle fizyoterapist aynı mı?
+
+Hayır. **Masör** (masaj meslek elemanı) sertifika ile çalışır; kas-iskelet hastalık tedavisi yetkisi yoktur. Fizyoterapist 4 yıllık lisans sahibi sağlık meslek mensubudur.
+
+### SGK fizik tedavi karşılar mı?
+
+Evet — FTR hekim konsültasyonu + FTR planı ile. Özel merkezde kısmi, devlet hastanesinde tam karşılama.
+
+### PRP / kök hücre enjeksiyonu kim yapar?
+
+Yetkili hekim (FTR, ortopedi, kadın doğum alt-dalları, estetik). **Fizyoterapist enjeksiyon yapamaz** — yasa dışı.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["fizik-tedavi"],
+    sources: [
+      {
+        title: "Türk Fiziksel Tıp ve Rehabilitasyon Derneği",
+        publisher: "TFTRD",
+        url: "https://www.tftrd.org.tr",
+      },
+      {
+        title: "Türkiye Fizyoterapistler Derneği",
+        publisher: "TFD",
+        url: "https://www.fizyoterapistler.org",
+      },
+      {
+        title: "World Confederation for Physical Therapy",
+        publisher: "WCPT",
+        url: "https://world.physio",
+      },
+    ],
+  },
 ];
 
 export function findBlogPost(slug: string): BlogPost | undefined {
