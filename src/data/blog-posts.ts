@@ -7562,6 +7562,559 @@ Hyaluronik asit dolgu, doğru ürün-bölge-uygulayıcı eşleşmesinde modern e
       },
     ],
   },
+
+  // ═════════════════════════════════════════════════════════════════════════
+  // 2026-12-17 batch — Seçim rehberleri (generic SEO için high-intent)
+  // ═════════════════════════════════════════════════════════════════════════
+  {
+    slug: "estetik-cerrah-secimi-rehberi",
+    title: "Estetik Cerrahi Hekim Seçimi: 10 Kriter ve Doğrulama Rehberi",
+    excerpt:
+      "Estetik cerrahi operasyon için hekim seçerken TTB sicil, uzmanlık belgesi, dernek üyeliği ve klinik akreditasyonu değerlendirme kriterleri.",
+    bodyMd: `[Estetik, plastik ve rekonstrüktif cerrahi](/branslar/estetik-cerrahi) alanında operasyon planlıyorsanız — hekim seçimi, sonucun kalıcılığı ve komplikasyon riski açısından kritiktir. Türkiye'de yıllık yüz binlerce estetik operasyon yapılıyor; ancak her "estetik cerrah" aynı yetkinlikte değil. Bu rehber **bilgilendirme amaçlıdır**, bireysel karar için mutlaka hekiminize danışın.
+
+> 📌 Bu rehberde yer alan kriterler [Türk Plastik Rekonstrüktif ve Estetik Cerrahi Derneği (TPRECD)](https://www.plastikcerrahi.org.tr) ve uluslararası dernek (ISAPS, ASPS) standartlarına dayalıdır.
+
+## 1. Uzmanlık Belgesi ve Branş Teyidi
+
+Türkiye'de **estetik cerrahi** diye ayrı bir uzmanlık dalı yoktur. Estetik operasyonlar **Plastik, Rekonstrüktif ve Estetik Cerrahi** uzmanlık belgesine sahip hekimler tarafından yapılır. Bu uzmanlık; 6 yıllık tıp eğitimi + 5 yıllık uzmanlık eğitimini içerir.
+
+### Doğrulama kaynakları
+
+- Hekimin **TTB sicil numarası** aktif mi? Her [doktor profili](/branslar/estetik-cerrahi) TurkaDoctor'da TTB sicil doğrulaması ile gösterilir.
+- **Çalıştığı kurum** devlet, üniversite veya özel hastane mi? Muayenehane dışı pratik varsa, hangi kurumda?
+- Uzmanlık belgesi **TPRECD üyesi** bir hekim tarafından mı verilmiş?
+
+> ⚠️ **Dikkat:** "Estetisyen hekim" veya "dermokozmetolog" gibi ünvanlar **plastik cerrahi uzmanlığı değildir**. Cerrahi (kesi ve dikiş gerektiren) işlemler için plastik cerrahi uzmanlık belgesi şart.
+
+## 2. Dernek Üyelikleri
+
+Hekimin mesleki dernek üyelikleri, aktif olarak alandaki güncel gelişmelerle ilgilendiğinin göstergesidir.
+
+### Değer sırasına göre dernekler
+
+- **TPRECD** (Türk Plastik Rekonstrüktif ve Estetik Cerrahi Derneği) — Türkiye'de standart
+- **ISAPS** (International Society of Aesthetic Plastic Surgery) — uluslararası prestij
+- **ASPS** (American Society of Plastic Surgeons) — Amerika Birleşik Devletleri standardı
+- **EASAPS / EAPS** — Avrupa dernekleri
+- **IPRAS** — uluslararası konfederasyon
+
+ISAPS üyeliği için hekimin yurtdışında bilimsel sunum, yayın veya referans göstermiş olması gerekir; bu yüzden uluslararası düzeyde aktif olmanın kanıtıdır.
+
+## 3. Klinik veya Hastane Akreditasyonu
+
+Operasyonun yapılacağı tesisin akreditasyonu, güvenlik ve standart açısından hekim kadar önemlidir.
+
+### Aranacak akreditasyonlar
+
+- **Sağlık Bakanlığı ruhsatı** (Türkiye için zorunlu minimum)
+- **JCI** (Joint Commission International) — uluslararası altın standart
+- **ISO 9001:2015** — kalite yönetim sistemi
+- **Temos** — medical tourism tesislerinde Avrupa standardı
+- **ISQua** — uluslararası kalite akreditasyonu
+
+TurkaDoctor'daki [klinik profilleri](/klinik) her tesisin akreditasyon bilgisini yansıtır.
+
+## 4. Yapılacak Operasyonda Deneyim
+
+Plastik cerrahi geniş bir alandır; her hekim her operasyonda aynı deneyime sahip değildir. [Rinoplasti](/tedaviler/rinoplasti), [meme büyütme](/tedaviler/meme-buyutme), [karın germe](/tedaviler/karin-germe), [BBL](/tedaviler/bbl) gibi operasyonların her birinin kendine özgü teknik incelikleri vardır.
+
+### Deneyim göstergeleri
+
+- Yıllık kaç operasyon yapıyor? (Yüksek volume değil, **düzenli pratik** önemli)
+- Spesifik operasyonda **uzmanlaşma** var mı?
+- Bilimsel yayın, sempozyum sunumu — hekim alanında aktif takip ediyor mu?
+
+> 💡 **İpucu:** İlk konsültasyonda hekime "bu operasyonu yılda kaç kez yapıyorsunuz?" diye sormak etik değildir ancak "deneyim profilinizi paylaşır mısınız?" sorusu yöneltilebilir.
+
+## 5. Öncesi-Sonrası Fotoğraf Mevzuatı
+
+Türkiye'de 2023 Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği ile **öncesi-sonrası fotoğraf yayınlanması yasak**. Yasağa rağmen fotoğraf paylaşan hekim/klinik mevzuat açısından **riskli konumdadır**.
+
+Konsültasyon sırasında hekimin size **kendi referans arşivinden** benzer vakalara dair bilgi paylaşması mümkün; ancak bunun kamuya açık reklam olarak paylaşılması yasaktır.
+
+## 6. İletişim ve Konsültasyon Kalitesi
+
+İlk konsültasyonda değerlendirilecek faktörler:
+
+- Hekim size yeterli zaman ayırıyor mu? (Standart: 30-45 dk)
+- **Riskleri ve komplikasyonları** açıkça anlatıyor mu?
+- "Garantili sonuç" vaat ediyor mu? (Vaat varsa **uzak durun** — mevzuat ve etik ihlal)
+- Alternatif yöntemleri değerlendiriyor mu?
+- Sizin beklentilerinizi gerçekçi mi buluyor?
+
+> ⚠️ **Kırmızı bayrak:** "%100 başarı", "garantili iyileşme", "sonuç kesin" ifadeleri **etik ihlal**. Bu ifadeleri kullanan hekim/klinikten uzak durun.
+
+## 7. Komplikasyon ve Risk Şeffaflığı
+
+Her cerrahi operasyonun riskleri vardır. [Risk ve komplikasyonlar](/tedaviler/rinoplasti) rehberlerimizde her operasyon için detaylı yer alır. Hekim bu risklerin **tümünü** açıklamalıdır.
+
+### Standart soru listesi
+
+- En olası komplikasyon nedir?
+- Komplikasyon durumunda süreç nasıl yönetilir?
+- İkinci operasyon (revizyon) gerekebilir mi?
+- Hangi durumlarda acil müdahale gerekir?
+
+## 8. Fiyatlandırma ve Mevzuat
+
+**Sağlık hizmetlerinde fiyat reklamı yasaktır.** TurkaDoctor'da fiyat bilgisi yayımlanmaz. Konsültasyonda fiyat sorulabilir; ancak:
+
+- Sosyal medyada/sitesinde **fiyat reklamı yapan** hekim/klinik → mevzuat ihlal
+- **Kampanya/indirim** vaat eden → tıbbi reklam, ihlal
+- **Taksitli ödeme** öne çıkarma → mevzuat ihlal
+
+> 📌 Fiyat tek başına kaliteyi göstermez. Çok düşük fiyat teklif eden klinik — maliyet düşürmek için güvenlik, steril ortam veya deneyimli ekipten taviz veriyor olabilir.
+
+## 9. Çoklu Kaynak Yorum Değerlendirmesi
+
+Tek bir platformun yorumu yeterli değildir. TurkaDoctor profillerinde Google, Trustpilot, WhatClinic gibi çoklu kaynaklardan yorum sinyalleri yer alır.
+
+### Değerlendirme kriteri
+
+- **Tutarlılık:** Farklı platformlarda benzer puan dağılımı mı?
+- **Detay:** Yorumlar genel övgü mü, somut deneyim anlatımı mı?
+- **Olumsuz yorumlar nasıl yönetilmiş?** Hekim/klinik yanıt veriyor mu?
+
+Sadece 5 yıldızlı yorumlar şüphelidir; ortalama 4.2-4.7 arası aralık daha gerçekçi gösterir.
+
+## 10. İkinci Görüş Alma
+
+Önemli bir operasyon kararı öncesi **ikinci bir hekimin görüşünü alın**. TurkaDoctor'da [şehrinizdeki plastik cerrahların](/branslar/estetik-cerrahi) alfabetik dizini üzerinden ulaşabilirsiniz.
+
+İkinci görüş; farklı teknik önerisi, farklı risk değerlendirmesi veya alternatif yaklaşım sunabilir. Aynı sonuca ulaşırsanız, bu da ilk kararınızı güçlendirir.
+
+## Sık Sorulan Sorular
+
+### Plastik cerrahi ile estetik cerrahi aynı şey mi?
+
+Türkiye'de ayrı değil. Estetik işlemler **Plastik, Rekonstrüktif ve Estetik Cerrahi** uzmanlığı altında yapılır. "Estetik cerrah" halk dilinde kullanılan kısa ifadedir; resmi uzmanlık belgesi her zaman plastik cerrahidir.
+
+### İnternette "en iyi plastik cerrah" nasıl bulunur?
+
+"En iyi" subjektif bir kavramdır; TurkaDoctor sıralama yapmaz. Yukarıdaki 10 kriteri ([TTB sicil](/branslar/estetik-cerrahi), uzmanlık belgesi, dernek üyeliği, klinik akreditasyonu, operasyonda deneyim, risk şeffaflığı) kullanarak size uygun hekimi seçin.
+
+### İlk konsültasyonda ne sormalıyım?
+
+Yukarıdaki 10 kriter + kişisel durumunuz (yaş, sağlık durumu, ilaç kullanımı, beklenti). Risk ve iyileşme süreci hakkında detaylı not alın.
+
+### İkinci görüş almak ayıp mı?
+
+Hayır. İkinci görüş, cerrahi kararlarda **standart iyi uygulamadır**. Hekimler de bunu normal karşılar.
+
+## Kaynaklar
+
+Bu rehber aşağıdaki kaynaklara dayalıdır; tam listeyi [editöryel politika](/editoryel-politika) sayfamızda görebilirsiniz.`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["estetik-cerrahi"],
+    relatedProcedureSlugs: [
+      "rinoplasti",
+      "yuz-germe",
+      "meme-buyutme",
+      "karin-germe",
+    ],
+    sources: [
+      {
+        title: "Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği",
+        publisher: "Resmi Gazete (T.C. Sağlık Bakanlığı)",
+        url: "https://www.resmigazete.gov.tr",
+      },
+      {
+        title: "Türk Plastik Rekonstrüktif ve Estetik Cerrahi Derneği",
+        publisher: "TPRECD",
+        url: "https://www.plastikcerrahi.org.tr",
+      },
+      {
+        title: "Choosing a Plastic Surgeon — Patient Safety Guidelines",
+        publisher: "American Society of Plastic Surgeons (ASPS)",
+        url: "https://www.plasticsurgery.org",
+      },
+      {
+        title: "International Society of Aesthetic Plastic Surgery",
+        publisher: "ISAPS",
+        url: "https://www.isaps.org",
+      },
+    ],
+  },
+
+  {
+    slug: "sac-ekimi-klinik-secimi-rehberi",
+    title: "Saç Ekimi Klinik Seçimi: Teknik, Hekim ve Akreditasyon",
+    excerpt:
+      "Saç ekimi için klinik seçerken operasyonu yapan hekimin uzmanlığı, uygulanan teknik (FUE/DHI/Safir), tesis akreditasyonu ve etik kriterler.",
+    bodyMd: `[Saç ekimi](/tedaviler/sac-ekimi) için klinik seçimi; operasyonun başarısı, komplikasyon riski ve uzun vadeli sonuç kalıcılığı açısından belirleyicidir. Türkiye saç ekimi medical tourism'de dünya lideri konumunda — ancak her klinik aynı standartta değil. Bu rehber **bilgilendirme amaçlıdır**; bireysel karar için [hekiminize danışın](/branslar/sac-ekimi).
+
+> 📌 Saç ekimi Türkiye'de **estetik, plastik ve rekonstrüktif cerrahi** veya **dermatoloji** uzmanlık belgesine sahip hekimler tarafından yapılmalıdır. [TurkaDoctor saç ekimi branşı](/branslar/sac-ekimi) altında doğrulanmış hekim listeleri alfabetik olarak yer alır.
+
+## 1. Operasyonu Kim Yapıyor?
+
+En kritik soru. Saç ekimi Türkiye'de maalesef **yetkisiz kişilerin yaptığı operasyon** şikayeti en çok duyulan alanlardan biridir.
+
+### Yasal durum
+
+- Saç ekimi **cerrahi bir işlemdir** ve yetkisiz uygulama **TCK 257/238 ihlal**
+- Operasyon **mutlaka yetkili bir hekim tarafından** yapılmalı veya doğrudan hekim gözetiminde ilerlemelidir
+- Hair technician (saç teknisyeni) **ekip üyesidir**, baş uygulayıcı değildir
+
+### Doğrulama
+
+- İlk konsültasyonda hekimin **operasyonda fiilen bulunacağını teyit edin**
+- "Hekim planlar, ekip uygular" modeli **yasal gri alan**. Hekim fiilen operasyonun içinde olmalı
+- TTB sicil doğrulaması için [saç ekimi hekim profilleri](/branslar/sac-ekimi) üzerinden inceleyin
+
+> ⚠️ **Kırmızı bayrak:** "Saç ekimi uzmanı" değil "dr. unvanı olmayan teknisyen" baş uygulayıcıysa, bu **yasa dışıdır**. Kliniği derhal değerlendirmeyin.
+
+## 2. Teknik ve Donanım
+
+Modern saç ekimi teknikleri 4 ana başlıkta özetlenebilir:
+
+### FUE (Follicular Unit Extraction)
+
+- Mikro punch ile foliküller tek tek alınır
+- Donör bölgede daha az iz
+- Standart ve en yaygın yöntem
+
+### DHI (Direct Hair Implantation)
+
+- Choi pen (implanter) ile greft direkt yerleştirilir
+- Kanal açma + yerleştirme tek seansta
+- Daha dense (sıkı) sonuç mümkün
+
+### Sapphire FUE (Safir FUE)
+
+- Metal bıçak yerine safir uçlu özel bıçak
+- Daha küçük kanallar, daha az travma
+- Daha hızlı iyileşme, daha az ödem
+
+### Robotic FUE
+
+- ARTAS gibi robotik sistemler
+- Üstün hassasiyet ancak maliyet yüksek
+- Türkiye'de yaygın değil
+
+> 💡 **İpucu:** En iyi teknik, saç ve cilt yapınıza en uygun olandır. Hekim konsültasyonda size özel öneriyi gerekçeli sunmalıdır. "Her hasta için aynı teknik" uygulayan klinik şüpheli.
+
+## 3. Klinik Akreditasyonları
+
+Saç ekimi medical tourism'de klinik akreditasyonu, uluslararası hasta güveni açısından önemlidir.
+
+### Aranacak akreditasyonlar
+
+- **Sağlık Bakanlığı ruhsatı** (Türkiye için zorunlu)
+- **ISO 9001:2015** — kalite yönetim
+- **Temos** — medical tourism Avrupa standardı
+- **JCI** — klinik genellikle hastane akreditasyonu, az sayıda saç ekimi merkezinde
+
+### Fiziki standartlar
+
+- Steril ameliyathane (operasyon odası)
+- Konsültasyon odası ve hasta mahremiyeti
+- Post-op bakım alanı (yıkama ve kontrol)
+- Transfer hizmeti (medical tourism için)
+
+## 4. Pre-op Değerlendirme
+
+Konsültasyonda değerlendirilmesi gereken kriterler:
+
+- **Donör bölge yoğunluğu** — alabileceğimiz maksimum greft sayısı
+- **Scalp elastikliği** — cilt esnekliği
+- **Saç kaybı derecesi** (Norwood/Ludwig skalası)
+- **Genetik faktörler** — ailede erken dökülme var mı?
+- **Sistemik hastalıklar** — diyabet, kan sulandırıcı kullanımı
+- **Yaş** — çok erken operasyon dalgalı dökülmeye yol açar
+
+> ⚠️ **Dikkat:** 25 yaşından önce saç ekimi genellikle **önerilmez**. Dökülme paterni oturmadan yapılan ekim, 10 yıl sonra "kıyı şeridi" (unnatural line) görünüme yol açabilir.
+
+## 5. Greft Sayısı Şeffaflığı
+
+Klinik size **gerçek alınabilecek greft sayısını** söylemelidir. "5000 greft garantili" gibi iddialar genellikle **abartılıdır**.
+
+### Normal aralık
+
+- Tek seans FUE: 3000-5000 greft (donör yoğunluğuna bağlı)
+- Mega-session: 5000-6000+ greft (yorgunluk riski yüksek, başarı düşer)
+- İkinci seans gerekebilir (hastaya göre)
+
+> 💡 **İpucu:** Çok yüksek sayı vaat eden klinik, ya maksimum donörü alıp donör bölgede **kalıcı inceltme** yaratır ya da **bütünü nakletmeden yarım bırakır**. Her ikisi de kötü sonuç.
+
+## 6. Post-op Takip ve Garantiler
+
+Saç ekimi sonuç 12-18 ayda tam ortaya çıkar. Bu dönemde takip önemli.
+
+### Standart takip
+
+- 1., 3., 6., 9., 12. ay fotoğraflı kontrol
+- Yıkama rehberi + ilaç reçetesi
+- Komplikasyon durumunda 7/24 iletişim
+- PRP veya mezoterapi destek (opsiyonel)
+
+### "Garanti" mevzuatı
+
+**Türkiye'de "kalıcı sonuç garantisi"** verilemez — ihlal. Ancak klinik "greft tutma oranı düşerse ikinci seans ücretsiz" gibi **operasyonel garanti** sunabilir. Bu makul.
+
+## 7. Operasyon Öncesi İmzalanacak Belgeler
+
+- **Bilgilendirilmiş onam formu** (riskler, iyileşme süreci, komplikasyonlar)
+- **Operasyon planı** (greft sayısı, teknik, bölgeler)
+- **Fatura ve hizmet detayı**
+- **İzin ve KVKK aydınlatma**
+
+Bu belgeleri **önce okuyun**, sonra imzalayın. Klinik "çabuk imzalayın operasyon başlıyor" baskısı yapıyorsa, bu **acil durum sinyali**.
+
+## 8. Medical Tourism Paket Değerlendirme
+
+Yurtdışından geliyorsanız paket detayları:
+
+- **Konaklama** (hangi otel, kaç yıldız, operasyona mesafe)
+- **Transfer** (havalimanı-otel-klinik)
+- **Çevirmen/tercüman** hizmeti
+- **Pre-op lab testleri** dahil mi?
+- **Post-op bakım ürünleri** dahil mi?
+- **Komplikasyon sigortası** mevcut mu?
+
+> 📌 Medical tourism paketlerinde fiyat reklamı Türkiye'de yasaktır. Yurt dışında paylaşılan "€X all-inclusive" ilanları etik tartışmalıdır. Kalite ile fiyat arasındaki dengeyi değerlendirin.
+
+## Sık Sorulan Sorular
+
+### Hangi teknik en iyi?
+
+Tek doğru cevap yok. [FUE, DHI, Sapphire](/tedaviler/sac-ekimi) teknikleri farklı durumlara uygun. Hekim konsültasyonunda size özel öneri alın.
+
+### Saç ekimini kim yapmalı?
+
+**Plastik, rekonstrüktif ve estetik cerrahi** veya **dermatoloji** uzmanı hekim. Diğer branşlar yasal olarak yetkisiz.
+
+### Türkiye'de saç ekimi güvenli mi?
+
+Yetkili hekim + akreditasyonlu klinik ise evet. [TurkaDoctor saç ekimi dizini](/branslar/sac-ekimi) üzerinden doğrulanmış profilleri inceleyin.
+
+### İkinci seans gerekir mi?
+
+Donör yoğunluğu ve dökülme derecesine bağlı. Hekim konsültasyonda değerlendirmeli; "tek seansta kesin sonuç" vaadi şüphelidir.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["sac-ekimi", "estetik-cerrahi", "dermatoloji"],
+    relatedProcedureSlugs: ["sac-ekimi", "sakal-ekimi"],
+    sources: [
+      {
+        title: "Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.resmigazete.gov.tr",
+      },
+      {
+        title: "ISHRS Guidelines for Hair Restoration",
+        publisher: "International Society of Hair Restoration Surgery",
+        url: "https://ishrs.org",
+      },
+      {
+        title: "European Society of Hair Restoration Surgery",
+        publisher: "ESHRS",
+        url: "https://www.eshrs.eu",
+      },
+    ],
+  },
+
+  {
+    slug: "dis-hekimi-secimi-rehberi",
+    title: "Diş Hekimi Seçimi: Uzmanlık, SB Ruhsatı ve Değerlendirme",
+    excerpt:
+      "Diş hekimi seçerken uzmanlık dalları, SB ruhsatı, klinik akreditasyonu, implant/estetik tedavi deneyimi ve değerlendirme kriterleri.",
+    bodyMd: `[Diş hekimi](/branslar/dis-hekimligi) seçimi; ağız sağlığı uzun vadede takip edilen bir süreç olduğu için özellikle önemlidir. Türkiye'de yıllık 40.000+ diş hekimi aktif çalışır; branş uzmanlıkları, klinik tipi ve deneyim alanları birbirinden farklıdır. Bu rehber **bilgilendirme amaçlıdır**; bireysel karar için hekiminize danışın.
+
+> 📌 Diş hekimliği Türkiye'de **Diş Hekimliği Fakültesi** (5 yıllık lisans) ile yapılır; uzmanlık ise **3-4 yıllık uzmanlık eğitimi** gerektirir ([ortodonti](/branslar/ortodonti), periodontoloji, endodonti, protez, ağız-diş-çene cerrahisi, pedodonti).
+
+## 1. Diş Hekimi mi, Uzman Diş Hekimi mi?
+
+Pratikte ikisi arasındaki fark genellikle bilinmez.
+
+### Diş hekimi (DH)
+
+- 5 yıllık lisans diploması
+- Genel diş tedavisi: dolgu, kanal tedavisi, çekim, protez, basit implant
+- Diş hekimliği cerrahi dışı tedavilerinin tamamı
+
+### Uzman diş hekimi (Uzm. DH)
+
+- Lisans + 3-4 yıl uzmanlık uzmanlık eğitimi
+- 8 ana uzmanlık alanı:
+  - **Ortodonti** — diş teli, invisalign, aligner
+  - **Periodontoloji** — diş eti ve diş destek dokusu
+  - **Endodonti** — kanal tedavisi (kompleks)
+  - **Protetik diş tedavisi** — kaplama, köprü, implant üstü protez
+  - **Ağız, diş ve çene cerrahisi** — kompleks ekstraksiyon, çene cerrahisi
+  - **Pedodonti** — çocuk diş hekimliği
+  - **Oral diagnoz ve radyoloji** — tanı
+  - **Restoratif diş tedavisi** — estetik restorasyon
+
+> 💡 **İpucu:** Basit tedaviler için genel diş hekimi yeterlidir. Kompleks tedaviler (çoklu implant, ortodontik aligner, ciddi periodontal hastalık, cerrahi çekim) için **ilgili uzmanlık belgesine sahip hekim** tercih edin.
+
+## 2. SB Ruhsatı ve Klinik Türü
+
+Türkiye'de diş sağlığı hizmetleri **Sağlık Bakanlığı ruhsatı** ile verilir.
+
+### Klinik tipleri
+
+- **Muayenehane** — tek hekim, kendi adına
+- **Poliklinik** — 2+ hekim, çok branş
+- **Ağız ve Diş Sağlığı Merkezi (ADSM)** — kompleks tesisler
+- **Üniversite hastanesi** — diş hekimliği fakültesi
+- **Devlet hastanesi** — diş polikliniği
+
+### Doğrulama
+
+- Tesisin **SB ruhsat numarası** görünür olmalı
+- [TurkaDoctor klinik profilleri](/klinik) her tesis için ruhsat bilgisini yansıtır
+- Uluslararası akreditasyon (JCI, ISO 9001) ek güvence
+
+## 3. Implant Tedavisi İçin Özel Kriterler
+
+[Diş implantı](/tedaviler/dis-implanti) yüksek maliyetli ve uzun vadeli bir tedavi. Hekim seçimi ekstra kritik.
+
+### İmplant yapan hekim
+
+- **Oral cerrahi** veya **periodontoloji** uzmanı (tercih)
+- Genel diş hekimi ancak implant sertifikası varsa yeterli
+- Yıllık belirli sayıda implant yerleştirmesi (düzenli pratik)
+
+### İmplant markası
+
+- **ITI** (Straumann), **Nobel Biocare** — premium
+- **AstraTech**, **Zimmer**, **Osstem**, **MIS** — orta-üst segment
+- Bilinmeyen Çin menşeli marka → **uzun vade garanti riski**
+
+> ⚠️ **Dikkat:** Yerleştirilen implantın markasını ve lot numarasını isteyin. 10 yıl sonra komplikasyon olursa **marka bilgisi gerekli**.
+
+## 4. Zirkonyum vs E.max vs Metal Destekli
+
+[Diş kaplama/laminate](/tedaviler/zirkonyum-kaplama) için malzeme seçimi önemli.
+
+### Zirkonyum
+
+- Dayanıklı, metal yok
+- Arka dişler için iyi
+- Translucency (ışık geçirgenliği) orta
+
+### E.max (lithium disilicate)
+
+- Üstün estetik, doğal görünüm
+- Ön dişler ve lamine için ideal
+- Zirkonyumdan biraz daha kırılgan
+
+### Metal destekli porselen (eski jenerasyon)
+
+- Yeni tedavilerde pek önerilmez
+- Diş eti kenarında metal şerit görünümü
+- Daha ucuz, ancak estetik dezavantaj
+
+## 5. Çocuk Diş Hekimi (Pedodontist)
+
+Çocuk diş sağlığı için [pedodonti uzmanı](/branslar/dis-hekimligi) tercih edilmelidir. Nedenleri:
+
+- Çocuk psikolojisi eğitimi
+- Süt dişi anatomisi
+- Erken çürük önleme stratejileri
+- Erken ortodontik değerlendirme
+
+## 6. Ortodonti Seçimi
+
+[Ortodonti](/tedaviler/ortodonti) 18 ay - 3 yıl süren bir tedavi. Hekim seçimi stabilite açısından önemli.
+
+### Ortodonti uzmanı
+
+- 4 yıllık uzmanlık eğitimi
+- Metal bracket, seramik bracket, lingual, aligner (Invisalign vb) deneyimi
+- Yeni tedavi — başlanmadan önce "planlı final görsel" sunmalı
+
+### Genel diş hekimi "ortodontik tedavi" yapabilir mi?
+
+Yasal olarak evet; ancak kompleks vakalar için **ortodonti uzmanı tercih** edilmelidir. Basit aligner tedavileri genel hekim yapabilir.
+
+## 7. Konsültasyon ve Tedavi Planı
+
+İlk ziyarette alınacaklar:
+
+- **Ağız içi + panoramik röntgen** değerlendirmesi
+- Tedavi planı (hangi tedavi, hangi sırada)
+- **Alternatif seçenekler** değerlendirmesi
+- Zaman ve kontrollere dair plan
+- **Yazılı tedavi planı** (fiyat teklif değil, tedavi listesi)
+
+> 📌 Türkiye'de **fiyat reklamı yasak**. Klinik fiyat bilgisini konsültasyonda verir; sosyal medyada/web sitesinde fiyat yayınlamaz.
+
+## 8. Hijyen ve Steril Protokol
+
+### Gözlem noktaları
+
+- Her hasta için **steril set** kullanımı
+- Eldiven, maske, gözlük
+- Dekontaminasyon ve otoklav
+- Aerosol kontrolü (modern klinikler ağız dışı emme, HEPA filtre)
+
+Hijyen standardı yüksek tutulmuyorsa **enfeksiyon riski** artar. Klinik ziyareti sırasında temizlik ve düzen değerlendirin.
+
+## Sık Sorulan Sorular
+
+### Diş hekimi mi uzman diş hekimi mi tercih etmeli?
+
+Basit tedaviler için genel hekim yeterli. Kompleks vakalar (çoklu implant, ortodonti, ciddi periodontal hastalık) için ilgili uzmanlık belgeli hekim.
+
+### Türkiye'de medical tourism için diş hekimi seçerken nelere dikkat etmeli?
+
+SB ruhsatı + uluslararası akreditasyon (JCI, ISO 9001, Temos), hekimin uzmanlık ve dernek üyelikleri (TDB, TDHB), kullanılan implant markası ve post-op takip planı.
+
+### Şikayet durumunda ne yapılır?
+
+Önce hekim/klinik ile iletişim. Çözüm sağlanmazsa [Türk Diş Hekimleri Birliği (TDB)](https://www.tdb.org.tr) il odasına şikayet. Ağır ihlal varsa SB'ye başvuru.
+
+### İmplant ne kadar sürer?
+
+Basit implant 1-2 saat; iyileşme 3-6 ay. Protez yerleşmesi 6 ay sonrası. Sinüs lifting veya kemik greftli vakalarda süreç uzar.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["dis-hekimligi", "ortodonti"],
+    relatedProcedureSlugs: [
+      "dis-implanti",
+      "zirkonyum-kaplama",
+      "lamine-dis",
+      "ortodonti",
+    ],
+    sources: [
+      {
+        title: "Türk Diş Hekimleri Birliği",
+        publisher: "TDB",
+        url: "https://www.tdb.org.tr",
+      },
+      {
+        title: "Diş Hekimliği Uygulamaları Yönetmeliği",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.resmigazete.gov.tr",
+      },
+      {
+        title: "ADA Statement on Dental Implants",
+        publisher: "American Dental Association",
+        url: "https://www.ada.org",
+      },
+      {
+        title: "FDI World Dental Federation Standards",
+        publisher: "FDI",
+        url: "https://www.fdiworlddental.org",
+      },
+    ],
+  },
 ];
 
 export function findBlogPost(slug: string): BlogPost | undefined {
