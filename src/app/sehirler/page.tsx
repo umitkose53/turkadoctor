@@ -2,15 +2,16 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 import { cities, doctors, clinics } from "@/data";
-import { dtDoctorsByCity } from "@/data/dt-doctors";
+import { dtDoctorCount, dtDoctorsByCity } from "@/data/dt-doctors";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { Disclaimer } from "@/components/ui/disclaimer";
-import { ALPHABETICAL_DISCLAIMER } from "@/lib/seo/title";
+import { ALPHABETICAL_DISCLAIMER, SITE_NAME, SITE_URL } from "@/lib/seo/title";
 import { breadcrumb, jsonLdScript } from "@/lib/seo/jsonld";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Şehirler",
-  description: "Türkiye geneli doktor ve klinik dizini şehirlere göre.",
+  title: "81 İl Doktor ve Klinik Dizini — Türkiye Şehirleri",
+  description:
+    "Türkiye'nin 81 ilindeki doktor ve klinikleri alfabetik olarak listeleyen dizin. Her il için TTB sicil ve sertifika doğrulamalı profiller.",
   path: "/sehirler",
 });
 
@@ -19,6 +20,21 @@ export default function SehirlerPage() {
     { name: "Anasayfa", url: "/" },
     { name: "Şehirler", url: "/sehirler" },
   ]);
+
+  const collectionLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Türkiye Şehirleri Doktor ve Klinik Dizini",
+    description:
+      "Türkiye'nin 81 ilindeki doktor ve klinik profillerinin alfabetik dizini.",
+    url: `${SITE_URL}/sehirler`,
+    inLanguage: "tr-TR",
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+  };
 
   const stats = cities
     .map((c) => ({
@@ -36,6 +52,10 @@ export default function SehirlerPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(bc) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(collectionLd) }}
+      />
 
       <nav aria-label="Site içi konum" className="mb-3 text-sm text-zinc-500">
         <ol className="flex flex-wrap items-center gap-1">
@@ -49,14 +69,27 @@ export default function SehirlerPage() {
         </ol>
       </nav>
 
-      <h1 className="text-balance text-3xl font-semibold tracking-tight text-zinc-900">
-        Türkiye Şehirleri
-      </h1>
-      <p className="mt-1 text-sm text-zinc-600">
-        {cities.length} şehir · alfabetik dizin
-      </p>
+      <header className="rounded-xl border border-zinc-200 bg-white p-6 md:p-8">
+        <h1 className="text-balance text-3xl font-semibold tracking-tight text-zinc-900 md:text-4xl">
+          Türkiye Şehirleri — 81 İl Doktor ve Klinik Dizini
+        </h1>
+        <p className="mt-3 text-base leading-relaxed text-zinc-700">
+          <strong>Kısa cevap:</strong> Türkiye&apos;nin {cities.length}{" "}
+          ilindeki doktor ve klinik profilleri alfabetik olarak
+          listelenmiştir. Her ilde{" "}
+          {(doctors.length + dtDoctorCount()).toLocaleString("tr-TR")}+ doktor
+          ve {clinics.length} klinikten branşa uygun profil
+          seçebilirsiniz. Listeler TTB sicil ve SB ruhsat doğrulamalıdır;
+          bilgilendirme amaçlıdır.
+        </p>
+        <p className="mt-3 text-sm text-zinc-600">
+          İllere tıklayarak o şehirdeki tüm branşlara, klinik ve hekim
+          dizinine ulaşabilirsiniz. Şehir hub sayfalarında branş kırılımı,
+          popüler tedaviler ve ilçe dağılımı yer alır.
+        </p>
+      </header>
 
-      <div className="mt-4">
+      <div className="mt-6">
         <Disclaimer variant="muted">{ALPHABETICAL_DISCLAIMER}</Disclaimer>
       </div>
 
