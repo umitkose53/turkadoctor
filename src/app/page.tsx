@@ -519,6 +519,64 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Şehir × Tedavi high-intent kombinasyonları — long-tail SEO için */}
+      <section className="mt-12">
+        <div className="flex items-end justify-between">
+          <h2 className="text-xl font-semibold text-zinc-900">
+            Şehirlere göre popüler tedaviler
+          </h2>
+        </div>
+        <p className="mt-1 text-sm text-zinc-600">
+          En çok aranan şehir ve tedavi kombinasyonları için hekim ve klinik
+          dizini.
+        </p>
+        <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
+          {[
+            // İstanbul
+            { city: "istanbul", proc: "rinoplasti" },
+            { city: "istanbul", proc: "sac-ekimi" },
+            { city: "istanbul", proc: "meme-buyutme" },
+            { city: "istanbul", proc: "yuz-germe" },
+            { city: "istanbul", proc: "dis-implanti" },
+            { city: "istanbul", proc: "liposuction" },
+            { city: "istanbul", proc: "botoks" },
+            { city: "istanbul", proc: "bbl" },
+            // Ankara
+            { city: "ankara", proc: "sac-ekimi" },
+            { city: "ankara", proc: "rinoplasti" },
+            { city: "ankara", proc: "dis-implanti" },
+            { city: "ankara", proc: "lasik" },
+            // İzmir
+            { city: "izmir", proc: "rinoplasti" },
+            { city: "izmir", proc: "sac-ekimi" },
+            { city: "izmir", proc: "meme-buyutme" },
+            // Antalya
+            { city: "antalya", proc: "sac-ekimi" },
+            { city: "antalya", proc: "dis-implanti" },
+            { city: "antalya", proc: "rinoplasti" },
+            // Diğer büyük şehirler
+            { city: "bursa", proc: "rinoplasti" },
+            { city: "konya", proc: "dis-implanti" },
+          ]
+            .map(({ city, proc }) => {
+              const c = cities.find((x) => x.slug === city);
+              const p = procedures.find((x) => x.slug === proc);
+              if (!c || !p) return null;
+              const label = `${c.name}'da ${p.name.replace(/ \(.+\)$/, "")}`;
+              return (
+                <Link
+                  key={`${city}-${proc}`}
+                  href={`/tedaviler/${proc}/${city}`}
+                  className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm font-medium text-zinc-800 hover:border-zinc-300 hover:bg-zinc-50"
+                >
+                  {label}
+                </Link>
+              );
+            })
+            .filter(Boolean)}
+        </div>
+      </section>
+
       {/* Mini SSS */}
       <section className="mt-12 rounded-2xl border border-zinc-200 bg-white p-6 md:p-10">
         <h2 className="text-2xl font-semibold text-zinc-900">

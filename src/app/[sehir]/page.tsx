@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import {
   cities,
   specialties,
+  procedures,
   findCity,
   findSpecialty,
   doctorsByCity,
@@ -226,6 +227,50 @@ export default async function CityHubPage({
           </p>
         </section>
       ) : null}
+
+      {/* Popüler tedaviler bu şehirde — şehir×tedavi high-intent linkleri */}
+      {(() => {
+        // City'nin popüler branşları + global aesthetic hit prosedürler
+        const popularProcs = [
+          "rinoplasti",
+          "sac-ekimi",
+          "meme-buyutme",
+          "yuz-germe",
+          "dis-implanti",
+          "liposuction",
+          "botoks",
+          "bbl",
+          "lasik",
+          "karin-germe",
+          "goz-kapagi-estetigi",
+          "dolgu",
+        ]
+          .map((s) => procedures.find((p) => p.slug === s))
+          .filter((p) => p !== undefined);
+        if (popularProcs.length === 0) return null;
+        return (
+          <section className="mt-8 rounded-xl border border-zinc-200 bg-white p-6">
+            <h2 className="text-xl font-semibold text-zinc-900">
+              {city.name}&apos;da popüler tedaviler
+            </h2>
+            <p className="mt-1 text-xs text-zinc-500">
+              {city.name} ilinde en çok aranan prosedürler için hekim ve
+              klinik dizini.
+            </p>
+            <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
+              {popularProcs.map((p) => (
+                <Link
+                  key={p.slug}
+                  href={`/tedaviler/${p.slug}/${sehir}`}
+                  className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm font-medium text-zinc-800 hover:border-zinc-300 hover:bg-zinc-50"
+                >
+                  {p.name.replace(/ \(.+\)$/, "")}
+                </Link>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Popüler branşlar */}
       {popularSpecialties.length > 0 ? (
