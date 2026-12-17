@@ -24,6 +24,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import {
   ALPHABETICAL_DISCLAIMER,
   MEDICAL_INFO_DISCLAIMER,
+  SITE_URL,
 } from "@/lib/seo/title";
 import {
   doctorTitleVariant,
@@ -224,6 +225,24 @@ export default async function DoctorPage({
     hasMap: mapsSearchUrl,
   });
 
+  // Curated doktorlar için ek Speakable sinyali — AI voice search + Google
+  // Assistant TTS. DT doktorları noindex olduğu için bu schema dahil
+  // edilmez (AI'nin de thin sayfaları çekmesi istenmez).
+  const webPageLd = !isDtSource
+    ? {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        headline: `${doctor.titlePrefix ?? "Dr."} ${doctor.fullName}`,
+        description: `${primarySpecialty?.name ?? "Hekim"} profili`,
+        url: `${SITE_URL}/doktor/${doctor.slug}`,
+        inLanguage: "tr-TR",
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#doctor-intro"],
+        },
+      }
+    : null;
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
       <script
@@ -234,6 +253,12 @@ export default async function DoctorPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(ld) }}
       />
+      {webPageLd ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(webPageLd) }}
+        />
+      ) : null}
 
       {/* Breadcrumb */}
       <nav aria-label="Site içi konum" className="mb-3 text-sm text-zinc-500">
@@ -324,6 +349,26 @@ export default async function DoctorPage({
           </div>
         </div>
       </header>
+
+      {!isDtSource && primarySpecialty ? (
+        <p
+          id="doctor-intro"
+          className="mt-4 rounded-xl border border-zinc-200 bg-white p-4 text-base leading-relaxed text-zinc-800"
+        >
+          <strong>Kısa cevap:</strong> {doctor.titlePrefix ?? "Dr."}{" "}
+          {doctor.fullName},{" "}
+          {primarySpecialty.name} uzmanı{city ? ` (${city.name})` : ""}.
+          {primaryClinic ? ` ${primaryClinic.name}'da hizmet veriyor. ` : " "}
+          {doctor.ttbSicilNo
+            ? `TTB sicil numarası doğrulanmıştır. `
+            : ""}
+          {doctorProcedures.length > 0
+            ? `Profilde listelenen ${doctorProcedures.length} prosedür. `
+            : ""}
+          Profil bilgilendirme amaçlıdır; tedavi kararı için hekimle
+          görüşmeniz gerekir.
+        </p>
+      ) : null}
 
       {isDtSource ? (
         <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
