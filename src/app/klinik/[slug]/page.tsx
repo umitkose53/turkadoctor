@@ -23,6 +23,7 @@ import {
   ALPHABETICAL_DISCLAIMER,
   MEDICAL_INFO_DISCLAIMER,
   clinicTitle,
+  SITE_URL,
 } from "@/lib/seo/title";
 import {
   breadcrumb,
