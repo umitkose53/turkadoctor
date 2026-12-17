@@ -109,6 +109,24 @@ export default async function CityBranchPage({
   const remainingClinics = Math.max(0, allClinics.length - DISPLAY_LIMIT);
   const total = allDoctors.length + allClinics.length;
 
+  // İlçe dağılımı (curated + DT birleşik) — SEO uzun-kuyruk fırsatı
+  // "istanbul şişli estetik cerrah" gibi lokal aramalar için
+  const districtCounts = new Map<string, number>();
+  for (const d of allDoctors) {
+    if (!d.districtSlug) continue;
+    districtCounts.set(d.districtSlug, (districtCounts.get(d.districtSlug) ?? 0) + 1);
+  }
+  const districtList = [...districtCounts.entries()]
+    .map(([slug, count]) => ({
+      slug,
+      name:
+        slug.charAt(0).toLocaleUpperCase("tr-TR") +
+        slug.slice(1).replace(/-/g, " "),
+      count,
+    }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 16);
+
   // Aynı branş, farklı şehirler — top 6
   const relatedCities = cities
     .filter((c) => c.slug !== city.slug)
@@ -420,6 +438,30 @@ export default async function CityBranchPage({
                   ))}
                 </div>
               </details>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {/* İlçe dağılımı */}
+      {districtList.length > 1 ? (
+        <section className="mt-6 rounded-xl border border-zinc-200 bg-white p-6">
+          <h2 className="text-xl font-semibold text-zinc-900">
+            {city.name} ilçelerinde {sp.name}
+          </h2>
+          <p className="mt-1 text-xs text-zinc-500">
+            {city.name} genelinde ilçe bilgisi girilmiş hekimlerin
+            dağılımı ({districtList.length} ilçe).
+          </p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {districtList.map((d) => (
+              <span
+                key={d.slug}
+                className="inline-flex items-center gap-1 rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-xs text-zinc-800"
+              >
+                <span className="font-medium">{d.name}</span>
+                <span className="text-zinc-500">· {d.count}</span>
+              </span>
             ))}
           </div>
         </section>
