@@ -202,6 +202,11 @@ export default async function ProcedurePage({
           name: SITE_NAME,
           url: SITE_URL,
         },
+        // Speakable: AI voice + Google Assistant için TTS işareti
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#procedure-intro"],
+        },
       }
     : null;
 
@@ -285,12 +290,18 @@ export default async function ProcedurePage({
         </div>
 
         {p.intro ? (
-          <p className="mt-4 text-base leading-relaxed text-zinc-800">
-            {p.intro}
+          <p
+            id="procedure-intro"
+            className="mt-4 text-base leading-relaxed text-zinc-800"
+          >
+            <strong>Kısa cevap:</strong> {p.intro}
           </p>
         ) : p.description ? (
-          <p className="mt-4 text-base leading-relaxed text-zinc-800">
-            {p.description}
+          <p
+            id="procedure-intro"
+            className="mt-4 text-base leading-relaxed text-zinc-800"
+          >
+            <strong>Kısa cevap:</strong> {p.description}
           </p>
         ) : null}
       </header>
