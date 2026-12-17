@@ -60,7 +60,8 @@ export async function generateMetadata({
       sp.description ??
       `Türkiye genelinde ${sp.name} hizmeti veren hekim ve kliniklerin alfabetik dizini.`,
     path: `/branslar/${bransh}`,
-    noindex: total < 1,
+    // Branch hub zaten ulusal → eşik 20. Altında hub kalitesi düşük.
+    noindex: total < 20,
   });
 }
 

@@ -66,7 +66,9 @@ export async function generateMetadata({
   const clinicCount = clinicsByCityAndSpecialty(city.slug, sp.slug).length;
   const total = doctorCount + clinicCount;
 
-  // Doorway koruma: <5 listing → noindex
+  // Doorway koruma: <10 listing → noindex. 2026-12-17'de 5'ten 10'a sıkıldı
+  // (HCU sonrası daha katı kalite eşiği — ince hub sayfaları Google'ın
+  // genel site kalitesi algısını da bozuyor).
   return buildMetadata({
     title: cityBranchTitle({ city: city.name, branch: sp.name }),
     description: cityBranchDescription({
@@ -75,7 +77,7 @@ export async function generateMetadata({
       count: total,
     }),
     path: `/${sehir}/${bransh}`,
-    noindex: total < 5,
+    noindex: total < 10,
   });
 }
 

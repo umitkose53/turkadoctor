@@ -8,30 +8,29 @@ import {
   clinics,
 } from "@/data";
 import { blogPosts } from "@/data/blog-posts";
-import { allDtDoctorSlugs } from "@/data/dt-doctors";
 import { SITE_URL } from "@/lib/seo/title";
 
 /**
  * Sharded sitemap (Google 50.000 URL / dosya limiti).
  *
- * Shard 0  = curated (statik sayfa, şehir, branş, tedavi, klinik, curated doktor)
- * Shard 1  = blog yazıları (Google blog için weekly changefreq + priority 0.7)
- * Shard 2+ = Doctortakvimi havuzundaki ~160K hekim, slug bazlı bölünmüş
+ * Shard 0 = curated (statik sayfa, şehir, branş, tedavi, klinik, curated doktor)
+ * Shard 1 = blog yazıları (Google blog için weekly changefreq + priority 0.7)
+ *
+ * 2026-12-17: DT havuzu (~160K) sitemap'ten çıkarıldı. Audit sonucu
+ * sayfaların %100'ü thin content (procedureSlugs/clinicSlugs/signals boş)
+ * → 2026-06-07 HCU vurduğu profil. Google'a aktif tanıtım kesildi; DT
+ * doktor sayfaları ayrıca noindex,follow ile işaretli (doktor/[slug]/page.tsx).
+ * Crawl discovery iç linklerden mümkün; ama kalite sinyalini bozmaz.
  *
  * Next.js her shard'ı `/sitemap/<id>.xml` olarak üretir; `/sitemap.xml` ise
  * sitemap index (sitemap-index/route.ts).
  */
 
-const DT_SHARD_SIZE = 40_000;
 const CURATED_SHARD_ID = 0;
 const BLOG_SHARD_ID = 1;
-const DT_SHARDS_START_ID = 2;
 
 export async function generateSitemaps(): Promise<{ id: number }[]> {
-  const dtSlugCount = allDtDoctorSlugs().length;
-  const dtShards = Math.ceil(dtSlugCount / DT_SHARD_SIZE);
-  // 0 = curated, 1 = blog, 2..2+dtShards = DT
-  return Array.from({ length: DT_SHARDS_START_ID + dtShards }, (_, i) => ({ id: i }));
+  return [{ id: CURATED_SHARD_ID }, { id: BLOG_SHARD_ID }];
 }
 
 export default async function sitemap({
@@ -45,18 +44,8 @@ export default async function sitemap({
   const numId =
     typeof resolvedId === "string" ? parseInt(resolvedId, 10) : resolvedId;
 
-  if (numId === CURATED_SHARD_ID) return curatedSitemap(now);
   if (numId === BLOG_SHARD_ID) return blogSitemap(now);
-
-  const dtSlugs = allDtDoctorSlugs();
-  const start = (numId - DT_SHARDS_START_ID) * DT_SHARD_SIZE;
-  const slice = dtSlugs.slice(start, start + DT_SHARD_SIZE);
-  return slice.map((slug) => ({
-    url: `${SITE_URL}/doktor/${slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.5,
-  }));
+  return curatedSitemap(now);
 }
 
 /** Blog sitemap — Google'a blog yazılarını ayrı sinyal olarak tanıtır. */

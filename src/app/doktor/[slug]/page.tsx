@@ -58,7 +58,8 @@ export async function generateMetadata({
   params: Promise<RouteParams>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const doctor = findDoctor(slug) ?? findDtDoctor(slug);
+  const curatedDoctor = findDoctor(slug);
+  const doctor = curatedDoctor ?? findDtDoctor(slug);
   if (!doctor) return {};
 
   const sp = findSpecialty(doctor.specialtySlugs[0])?.name ?? "Hekim";
@@ -83,10 +84,20 @@ export async function generateMetadata({
     clinicName,
     procedureNames,
   };
+  // 2026-12-17: DT havuzu (~160K) thin content; procedureSlugs/clinicSlugs/signals
+  // tamamen boş. 2026-06-07 HCU vurduğu profil. Curated olmayan DT doktorlara
+  // noindex,follow — Google crawl etsin ama index etmesin. Curated profillere
+  // kalite sinyali yoğunlaşsın.
+  const isThinDtDoctor =
+    !curatedDoctor &&
+    doctor.procedureSlugs.length === 0 &&
+    doctor.clinicSlugs.length === 0 &&
+    (doctor.signals ?? []).length === 0;
   return buildMetadata({
     title: doctorTitleVariant(args),
     description: doctorDescriptionVariant(args),
     path: `/doktor/${slug}`,
+    noindex: isThinDtDoctor,
   });
 }
 

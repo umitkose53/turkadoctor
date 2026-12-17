@@ -60,7 +60,8 @@ export async function generateMetadata({
       city.intro?.slice(0, 156) ??
       `${city.name} il sınırları içindeki doktor ve klinikleri alfabetik dizini. ${total} listing.`,
     path: `/${sehir}`,
-    noindex: total < 1,
+    // City hub eşiği 10 — <10 listing'lik il kalite sinyalini zayıflatır.
+    noindex: total < 10,
   });
 }
 
