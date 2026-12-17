@@ -125,6 +125,21 @@ export default async function ClinicPage({
     ],
   });
 
+  // Speakable için page-level MedicalWebPage schema (AI voice + Google
+  // Assistant TTS). Klinik entity Hospital/MedicalClinic ayrı JSON-LD.
+  const webPageLd = {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    headline: clinic.name,
+    description: `${TYPE_LABELS[clinic.type]} · ${city?.name ?? "Türkiye"}`,
+    url: `${SITE_URL}/klinik/${slug}`,
+    inLanguage: "tr-TR",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "#clinic-intro"],
+    },
+  };
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
       <script
@@ -134,6 +149,10 @@ export default async function ClinicPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(ld) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(webPageLd) }}
       />
 
       <nav aria-label="Site içi konum" className="mb-3 text-sm text-zinc-500">
@@ -167,7 +186,7 @@ export default async function ClinicPage({
           >
             {clinic.name.slice(0, 2).toLocaleUpperCase("tr-TR")}
           </div>
-          <div>
+          <div className="min-w-0 flex-1">
             <h1 className="text-2xl font-semibold tracking-tight text-zinc-900 md:text-3xl">
               {clinic.name}
             </h1>
@@ -175,6 +194,27 @@ export default async function ClinicPage({
               {TYPE_LABELS[clinic.type]}
               {city ? ` · ${city.name}` : ""}
               {clinic.districtSlug ? ` · ${clinic.districtSlug}` : ""}
+            </p>
+            <p
+              id="clinic-intro"
+              className="mt-3 text-sm leading-relaxed text-zinc-700"
+            >
+              <strong>Kısa cevap:</strong> {clinic.name},{" "}
+              {TYPE_LABELS[clinic.type].toLocaleLowerCase("tr-TR")} tipinde
+              bir sağlık tesisi{city ? ` (${city.name})` : ""}.{" "}
+              {clinic.sbRuhsatNo
+                ? "Sağlık Bakanlığı ruhsatlı. "
+                : ""}
+              {clinic.jciCert ? "JCI akreditasyonlu. " : ""}
+              {clinic.temosCert ? "Temos akreditasyonlu. " : ""}
+              {clinic.isoCerts?.length
+                ? `ISO sertifikaları: ${clinic.isoCerts.join(", ")}. `
+                : ""}
+              {clinic.specialties.length > 0
+                ? `Hizmet verdiği branş sayısı: ${clinic.specialties.length}. `
+                : ""}
+              TurkaDoctor sıralama ve tıbbi reklam yapmaz; içerik
+              bilgilendirme amaçlıdır.
             </p>
             {clinic.address ? (
               <p className="mt-1 text-sm text-zinc-600">📍 {clinic.address}</p>
