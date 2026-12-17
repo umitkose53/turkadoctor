@@ -169,6 +169,10 @@ export default async function BranchHubPage({
           name: SITE_NAME,
           url: SITE_URL,
         },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#branch-intro"],
+        },
       }
     : null;
 
@@ -237,12 +241,18 @@ export default async function BranchHubPage({
         </div>
 
         {sp.intro ? (
-          <p className="mt-4 text-base leading-relaxed text-zinc-800">
-            {sp.intro}
+          <p
+            id="branch-intro"
+            className="mt-4 text-base leading-relaxed text-zinc-800"
+          >
+            <strong>Kısa cevap:</strong> {sp.intro}
           </p>
         ) : sp.description ? (
-          <p className="mt-4 text-base leading-relaxed text-zinc-800">
-            {sp.description}
+          <p
+            id="branch-intro"
+            className="mt-4 text-base leading-relaxed text-zinc-800"
+          >
+            <strong>Kısa cevap:</strong> {sp.description}
           </p>
         ) : null}
       </header>

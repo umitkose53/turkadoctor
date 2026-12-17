@@ -136,6 +136,10 @@ export default async function CityHubPage({
           : undefined,
         dateModified: city.lastReviewedAt,
         about: { "@type": "City", name: city.name },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#city-intro"],
+        },
       }
     : null;
 
@@ -192,8 +196,11 @@ export default async function CityHubPage({
         ) : null}
 
         {city.intro ? (
-          <p className="mt-4 text-base leading-relaxed text-zinc-800">
-            {city.intro}
+          <p
+            id="city-intro"
+            className="mt-4 text-base leading-relaxed text-zinc-800"
+          >
+            <strong>Kısa cevap:</strong> {city.intro}
           </p>
         ) : null}
       </header>

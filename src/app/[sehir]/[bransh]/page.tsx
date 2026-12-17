@@ -218,6 +218,10 @@ export default async function CityBranchPage({
         lastReviewed: sp.lastReviewedAt,
         about: { "@type": "MedicalSpecialty", name: sp.name },
         publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#hub-intro"],
+        },
       }
     : null;
 
@@ -291,6 +295,18 @@ export default async function CityBranchPage({
       </h1>
       <p className="mt-1 text-sm text-zinc-600">
         {total} listing · alfabetik sırada
+      </p>
+
+      {/* TL;DR — AI search için Kısa cevap */}
+      <p
+        id="hub-intro"
+        className="mt-4 rounded-xl border border-zinc-200 bg-white p-4 text-base leading-relaxed text-zinc-800"
+      >
+        <strong>Kısa cevap:</strong> {city.name} ilinde {sp.name} alanında
+        hizmet veren {allDoctors.length} doktor ve {allClinics.length}{" "}
+        klinik profili TTB sicil ve SB ruhsat doğrulamalı olarak alfabetik
+        sırayla listelenmiştir. TurkaDoctor sıralama ve tıbbi reklam yapmaz;
+        içerik bilgilendirme amaçlıdır.
       </p>
 
       <div className="mt-4">
