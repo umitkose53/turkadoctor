@@ -131,7 +131,45 @@ export default async function BlogPostPage({
     lastReviewed: post.lastReviewedAt,
     wordCount: post.bodyMd.split(/\s+/).filter(Boolean).length,
     timeRequired: `PT${readingMinutes}M`,
+    // Speakable: Google Assistant + AI voice search için TTS uygun bölüm
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#blog-title", ".blog-prose > p:first-of-type"],
+    },
   };
+
+  // FAQPage schema — bodyMd içinden "## Sık Sorulan Sorular" bölümünü parse et.
+  // AI Overview / Perplexity gibi AI search'lerde FAQ snippet'ı için güçlü sinyal.
+  function extractFaq(md: string): Array<{ q: string; a: string }> {
+    const faqMatch = md.match(
+      /## Sık Sorulan Sorular([\s\S]*?)(?=\n## |$)/,
+    );
+    if (!faqMatch) return [];
+    const section = faqMatch[1];
+    const qaPairs: Array<{ q: string; a: string }> = [];
+    const regex = /### (.+?)\n+([\s\S]*?)(?=\n### |$)/g;
+    let m: RegExpExecArray | null;
+    while ((m = regex.exec(section)) !== null) {
+      const q = m[1].trim();
+      const a = m[2].trim().replace(/\s+/g, " ");
+      if (q && a) qaPairs.push({ q, a });
+    }
+    return qaPairs;
+  }
+  const faqPairs = extractFaq(post.bodyMd);
+  const faqLd =
+    faqPairs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          inLanguage: "tr-TR",
+          mainEntity: faqPairs.map((qa) => ({
+            "@type": "Question",
+            name: qa.q,
+            acceptedAnswer: { "@type": "Answer", text: qa.a },
+          })),
+        }
+      : null;
 
   return (
     <div className="bg-zinc-50">
@@ -167,7 +205,10 @@ export default async function BlogPostPage({
             </div>
           ) : null}
 
-          <h1 className="mt-4 text-balance text-3xl font-bold tracking-tight text-zinc-900 md:text-5xl md:leading-tight">
+          <h1
+            id="blog-title"
+            className="mt-4 text-balance text-3xl font-bold tracking-tight text-zinc-900 md:text-5xl md:leading-tight"
+          >
             {post.title}
           </h1>
 
@@ -223,6 +264,12 @@ export default async function BlogPostPage({
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: jsonLdScript(articleLd) }}
           />
+          {faqLd ? (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{ __html: jsonLdScript(faqLd) }}
+            />
+          ) : null}
 
           <div className="blog-prose max-w-none">
             <ReactMarkdown

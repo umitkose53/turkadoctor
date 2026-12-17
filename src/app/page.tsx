@@ -11,6 +11,7 @@ import {
   dtDoctorsBySpecialty,
 } from "@/data/dt-doctors";
 import { clinics } from "@/data/clinics";
+import { blogPosts } from "@/data/blog-posts";
 
 import { Disclaimer } from "@/components/ui/disclaimer";
 import { Card } from "@/components/ui/card";
@@ -266,6 +267,70 @@ export default function Home() {
           <Stat label="Tedavi rehberi" value={totalProcedures} />
           <Stat label="Şehir" value={totalCities} />
         </div>
+      </section>
+
+      {/* AI-search TL;DR + editorial content — Google AI Overview + Perplexity için
+          featured snippet-friendly format. "Kısa cevap" paragraphı ile başlar. */}
+      <section
+        id="hizli-ozet"
+        className="mt-10 rounded-2xl border border-zinc-200 bg-white p-6 md:p-8"
+      >
+        <h2 className="text-xl font-semibold text-zinc-900">
+          TurkaDoctor nedir?
+        </h2>
+        <p className="mt-3 text-base leading-relaxed text-zinc-800">
+          <strong>Kısa cevap:</strong> TurkaDoctor, Türkiye genelindeki
+          doktor ve klinikleri — <strong>TTB sicil numarası</strong>, Sağlık
+          Bakanlığı ruhsatı ve uluslararası akreditasyonlar (JCI, ISO 9001,
+          Temos) üzerinden doğrulayarak listeleyen bir dizin platformudur.
+          Site <strong>bilgilendirme amaçlıdır</strong>; sıralama yapmaz,
+          tıbbi reklam yayımlamaz, tüm listeler alfabetiktir. {totalDoctors}+
+          doktor, {totalClinics} klinik, {totalCities} ildeki profiller
+          buradan değerlendirilebilir.
+        </p>
+        <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
+          <div>
+            <h3 className="text-sm font-semibold text-zinc-900">
+              Site neyi doğrular?
+            </h3>
+            <ul className="mt-2 space-y-1 text-sm text-zinc-700">
+              <li>✓ Doktor için <strong>TTB sicil numarası</strong></li>
+              <li>✓ Klinik için <strong>Sağlık Bakanlığı ruhsatı</strong></li>
+              <li>✓ Uluslararası akreditasyonlar (JCI, ISO, Temos)</li>
+              <li>✓ Uzmanlık belgesi + dernek üyeliği</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-sm font-semibold text-zinc-900">
+              Site neyi yapmaz?
+            </h3>
+            <ul className="mt-2 space-y-1 text-sm text-zinc-700">
+              <li>✗ "En iyi doktor" sıralaması</li>
+              <li>✗ Fiyat / kampanya reklamı</li>
+              <li>✗ Öncesi-sonrası fotoğraf</li>
+              <li>✗ Garantili sonuç vaadi</li>
+            </ul>
+          </div>
+        </div>
+        <p className="mt-4 text-sm leading-relaxed text-zinc-700">
+          İçerik{" "}
+          <Link
+            href="/tibbi-danisma-kurulu"
+            className="text-sky-700 hover:underline"
+          >
+            Tıbbi Danışma Kurulu
+          </Link>{" "}
+          tarafından gözden geçirilir; tüm tedavi rehberleri yazar + tıbbi
+          inceleyici + son güncelleme tarihi + kaynaklar ile yayımlanır. Bu
+          yaklaşım{" "}
+          <Link
+            href="/editoryel-politika"
+            className="text-sky-700 hover:underline"
+          >
+            editöryel politikamızda
+          </Link>{" "}
+          detaylı açıklanır.
+        </p>
       </section>
 
       {/* Estetik tedavi rehberleri */}
@@ -576,6 +641,54 @@ export default function Home() {
             .filter(Boolean)}
         </div>
       </section>
+
+      {/* Son blog yazıları — freshness sinyali + iç linkleme */}
+      {(() => {
+        const latestPosts = [...blogPosts]
+          .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+          .slice(0, 6);
+        return (
+          <section className="mt-12">
+            <div className="flex items-end justify-between">
+              <h2 className="text-xl font-semibold text-zinc-900">
+                Son yayınlanan rehberler
+              </h2>
+              <Link
+                href="/blog"
+                className="text-sm font-medium text-sky-700 hover:underline"
+              >
+                Tüm rehberler →
+              </Link>
+            </div>
+            <p className="mt-1 text-sm text-zinc-600">
+              Tıbbi inceleyici onaylı, kaynaklı bilgilendirme yazıları.
+            </p>
+            <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {latestPosts.map((p) => (
+                <Card key={p.slug} as="article">
+                  <h3 className="text-base font-semibold text-zinc-900">
+                    <Link
+                      href={`/blog/${p.slug}`}
+                      className="hover:underline"
+                    >
+                      {p.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2 line-clamp-3 text-sm text-zinc-600">
+                    {p.excerpt}
+                  </p>
+                  <div className="mt-3 flex items-center gap-2 text-xs text-zinc-500">
+                    {p.medicalReviewerName ? (
+                      <Badge variant="verified">✓ İnceleyici onaylı</Badge>
+                    ) : null}
+                    <span>Oku →</span>
+                  </div>
+                </Card>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Mini SSS */}
       <section className="mt-12 rounded-2xl border border-zinc-200 bg-white p-6 md:p-10">
