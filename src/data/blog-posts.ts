@@ -8115,6 +8115,624 @@ Basit implant 1-2 saat; iyileşme 3-6 ay. Protez yerleşmesi 6 ay sonrası. Sin�
       },
     ],
   },
+
+  {
+    slug: "goz-hekimi-secimi-rehberi",
+    title: "Göz Hekimi Seçimi: LASIK, SMILE, Katarakt ve Uzmanlık",
+    excerpt:
+      "Göz hekimi seçerken alt-uzmanlıklar, lazer göz tedavisinde kullanılan teknik, cihaz jenerasyonu ve değerlendirme kriterleri.",
+    bodyMd: `[Göz hastalıkları](/branslar/goz-hastaliklari) uzmanlığı birçok alt-uzmanlığı içerir. Standart göz muayenesinden kompleks retina cerrahisine kadar her ihtiyaç için uygun hekim profili farklıdır. Bu rehber **bilgilendirme amaçlıdır**; bireysel karar için hekiminize danışın.
+
+> 📌 Göz hastalıkları (oftalmoloji) uzmanlığı Türkiye'de 6 yıllık tıp + 4 yıllık uzmanlık eğitimi gerektirir. [TurkaDoctor göz branşı](/branslar/goz-hastaliklari) altında doğrulanmış hekimler alfabetik olarak yer alır.
+
+## 1. Alt-Uzmanlıklar
+
+Göz hekimi "genel" değildir; hemen her hekim bir alanda yoğunlaşmıştır.
+
+### Kornea / Refraktif cerrahi
+
+- [LASIK](/tedaviler/lasik), SMILE, PRK, Kontakt lens muayenesi
+- Keratokonus takibi
+
+### Retina
+
+- Diyabetik retinopati takibi
+- Makula dejenerasyonu
+- Retina yırtığı/dekolmanı cerrahisi
+
+### Glokom
+
+- Göz tansiyonu takibi
+- Trabekulektomi ve lazer tedavileri
+
+### Katarakt
+
+- Katarakt cerrahisi (fako, lazer destekli)
+- Prezbiyopi düzeltici lens implantı
+
+### Pediatrik oftalmoloji
+
+- Çocuk göz muayenesi
+- Şaşılık, ambliyopi
+
+### Oküloplastik cerrahi
+
+- Göz kapağı estetiği
+- Lakrimal kanal
+
+> 💡 **İpucu:** İhtiyacınıza uygun alt-uzmanlıkta deneyimli hekim arayın. Kataraktı en uygun olan "retina uzmanı" değil, "katarakt uzmanı" yapar.
+
+## 2. Lazer Göz Tedavisinde Teknik Seçimi
+
+[Lazer göz tedavisi](/tedaviler/lasik) için teknik seçimi hekim + cihaz + hasta profili üçlüsüne bağlıdır.
+
+### LASIK
+
+- Flep açılır, stromal doku ablate edilir, flep kapatılır
+- İyileşme hızlı (saatler)
+- İnce kornea veya keratokonus şüphesinde kontrendike
+
+### SMILE (Small Incision Lenticule Extraction)
+
+- Flepsiz, 2-4 mm kesiden lentikül çıkarılır
+- Kornea daha stabil kalır
+- Kuru göz riski daha az
+
+### PRK (Photorefractive Keratectomy)
+
+- Flep yok, yüzeyel epitel kaldırılır
+- İyileşme 4-7 gün (ağrılı)
+- İnce kornea ve spor yapanlar için uygun
+
+### Cihaz jenerasyonu
+
+- WaveLight EX500, Schwind Amaris 1050RS, Zeiss MEL90 — premium
+- Topografi destekli, wavefront-guided ablation — kişiselleştirilmiş tedavi
+
+> ⚠️ **Dikkat:** Cihaz markası önemli ancak **hekim deneyimi daha önemli**. Yıllık yüksek sayıda operasyon yapan ve komplikasyon yönetimi güçlü hekim öncelikli.
+
+## 3. Klinik Akreditasyonu
+
+### SB ruhsatı + uluslararası sertifika
+
+- Göz tedavisi merkezleri SB ruhsatlı özel hastane veya göz merkezi olmalı
+- JCI, ISO 9001, Temos akreditasyonu uluslararası standart
+
+### Fiziki standart
+
+- Modern cihaz park
+- Steril ameliyathane
+- Ön değerlendirme ekipmanı (Pentacam, OCT, biometri cihazı)
+
+## 4. Pre-op Değerlendirme
+
+### Göz muayenesi
+
+- **Tam göz muayenesi** (ön segment, arka segment)
+- **Pentacam veya Scheimpflug** topografi → kornea haritası
+- **OCT** → retina ve optik sinir
+- **Göz içi basınç** ölçümü
+- **Biometri** (lens implantı için göz uzunluğu)
+
+### Aday değerlendirmesi
+
+- Numara stabilitesi (son 1-2 yıl)
+- Kornea kalınlığı yeterli mi?
+- Kuru göz sendromu var mı?
+- Sistemik hastalık (diyabet, otoimmün)?
+
+## 5. Katarakt Cerrahisi Lens Seçimi
+
+[Katarakt cerrahisi](/tedaviler/lasik) için lens (IOL) seçimi önemli.
+
+### Monofokal lens
+
+- Tek odaklı (uzak veya yakın)
+- SGK karşılar, standart seçenek
+- Diğer mesafe için gözlük gerekir
+
+### Multifokal / Trifokal lens
+
+- Birden çok odak
+- Gözlük bağımlılığı azalır
+- Halo, glare etkisi mümkün
+
+### EDOF (Extended Depth of Focus)
+
+- Geniş odak aralığı
+- Multifokal'den daha az yan etki
+- Orta mesafe + uzak
+
+### Torik lens
+
+- Astigmatizmayı da düzeltir
+- Yüksek astigmatlı hastalar için uygun
+
+> 💡 **İpucu:** Lens seçimi hekim ile detaylı tartışılmalı. "En pahalı en iyi" değildir — yaşam tarzı, mesleğiniz, beklentileriniz belirleyicidir.
+
+## 6. Konsültasyon ve İletişim
+
+### Değerlendirme kriteri
+
+- Detaylı göz muayenesi (en az 30-45 dk)
+- Alternatif teknik seçenekleri açıklaması
+- Risk ve komplikasyon şeffaflığı
+- Hastaya özel öneri (shortcut yerine)
+
+### Kırmızı bayrak
+
+- "Her göz için aynı teknik"
+- "Garantili sonuç"
+- "20/20 görme kesin"
+- Pre-op değerlendirme hızla geçilen klinik
+
+## 7. Post-op Takip
+
+Lazer göz tedavisinde takip:
+
+- Operasyon sonrası 1. gün kontrol
+- 1 hafta, 1 ay, 3 ay, 6 ay, 1 yıl
+- Kuru göz tedavisi (ihtiyaca göre)
+- Uzun vade regresyon takibi (yıllık muayene)
+
+Katarakt cerrahisinde:
+
+- 1. gün, 1 hafta, 1 ay kontrol
+- Lens pozisyonu takibi
+
+## Sık Sorulan Sorular
+
+### LASIK, SMILE, PRK — hangisi en iyi?
+
+Tek doğru cevap yok. Kornea anatomisi, numara, yaşam tarzı belirleyici. [Rehber yazımızda](/blog/lasik-vs-smile-vs-prk-goz-lazer) detaylı karşılaştırma var.
+
+### Lazer göz tedavisi kaç yaşında yapılır?
+
+Minimum 18 yaş, ancak **numara stabilitesi** şart. Son 1-2 yıl numarasında değişiklik olmamalı. Çoğu klinik 21+ önerir.
+
+### Katarakt cerrahisinden sonra görmem normale döner mi?
+
+Evet, standart durumda. Lens tipine göre uzak+yakın gözlük bağımsızlığı değişir.
+
+### Türkiye'de göz tedavisi medical tourism güvenli mi?
+
+Yetkili hekim + akreditasyonlu merkez ise evet. [TurkaDoctor göz dizini](/branslar/goz-hastaliklari) üzerinden doğrulanmış profilleri inceleyin.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["goz-hastaliklari"],
+    relatedProcedureSlugs: ["lasik", "smile"],
+    sources: [
+      {
+        title: "Türk Oftalmoloji Derneği",
+        publisher: "TOD",
+        url: "https://www.todnet.org",
+      },
+      {
+        title: "American Academy of Ophthalmology Preferred Practice Patterns",
+        publisher: "AAO",
+        url: "https://www.aao.org",
+      },
+      {
+        title: "ESCRS European Society of Cataract & Refractive Surgeons",
+        publisher: "ESCRS",
+        url: "https://www.escrs.org",
+      },
+    ],
+  },
+
+  {
+    slug: "turkiye-medical-tourism-hasta-haklari",
+    title: "Türkiye Medical Tourism: Hasta Hakları ve Doğrulama Rehberi",
+    excerpt:
+      "Türkiye'ye sağlık hizmeti için gelenler için hekim ve klinik doğrulama, hasta hakları, mevzuat ve komplikasyon durumunda süreç rehberi.",
+    bodyMd: `Türkiye, medical tourism alanında dünya liderlerinden biridir. Saç ekimi, estetik cerrahi, diş tedavisi, obezite cerrahisi ve göz tedavilerinde yıllık yüz binlerce uluslararası hasta Türkiye'yi tercih ediyor. Bu rehber **bilgilendirme amaçlıdır**; bireysel karar için hekiminize ve ülkenizdeki sağlık danışmanınıza danışın.
+
+> 📌 Bu rehber Türkiye'ye sağlık turizmi için gelen hastalar + onların yakınları için yazılmıştır. Türkiye'de hasta hakları ve hekim/klinik doğrulama süreçleri üzerine pratik bilgi içerir.
+
+## 1. Türkiye'nin Medical Tourism Profili
+
+Türkiye medical tourism'de özellikle şu alanlarda güçlüdür:
+
+- **[Saç ekimi](/tedaviler/sac-ekimi)** — dünya pazarının önemli payı
+- **[Estetik cerrahi](/branslar/estetik-cerrahi)** — rinoplasti, meme, BBL
+- **[Diş tedavisi](/branslar/dis-hekimligi)** — implant, kaplama, lamine
+- **[Obezite cerrahisi](/tedaviler/obezite-cerrahisi)** — tüp mide, gastrik bypass
+- **[Göz tedavisi](/branslar/goz-hastaliklari)** — LASIK, SMILE, katarakt
+- **[Tüp bebek (IVF)](/tedaviler/tup-bebek)** — düşük maliyet, yüksek başarı
+
+Neden Türkiye seçiliyor? Kaliteli hekim eğitimi + modern tesis + rekabetçi maliyet + ulaşım kolaylığı + turistik cazibe.
+
+## 2. Hekim ve Klinik Doğrulama
+
+Yurt dışındaki hasta için kritik soru: "**Bu hekim ve klinik güvenilir mi?**"
+
+### Türkiye'de zorunlu düzenlemeler
+
+- **Her hekim** Türk Tabipleri Birliği (TTB) sicil numarası ile kayıtlı
+- **Her klinik** Sağlık Bakanlığı (SB) ruhsatı ile çalışır
+- **İlanlar ve tanıtım** Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği (2023) ile düzenlenir
+
+### Pratik doğrulama adımları
+
+1. **Hekim TTB sicil no'su**: TurkaDoctor'da her profil sicil doğrulaması gösterir
+2. **Klinik SB ruhsatı**: Klinik profilinde yer alır
+3. **Uluslararası akreditasyon**: JCI, ISO 9001, Temos
+4. **Dernek üyelikleri**: ISAPS, ISHRS, ADA, FDI (branşa göre)
+5. **Çoklu kaynak yorum**: Google, Trustpilot, WhatClinic, bağımsız forumlar
+
+> ⚠️ **Dikkat:** Sadece "Instagram'da popüler" veya "YouTube'da takipçili" hekim/klinik değerlendirme değildir. Resmi mesleki doğrulama şart.
+
+## 3. Türkiye'de Hasta Hakları
+
+Türkiye'de hasta hakları Hasta Hakları Yönetmeliği ile garanti altına alınır. **Uluslararası hastalar da aynı haklara sahiptir**.
+
+### Temel haklar
+
+- **Bilgilendirilme hakkı** — tedavi, risk, alternatif seçenekler
+- **Onam hakkı** — yazılı bilgilendirilmiş onam
+- **Mahremiyet hakkı** — tıbbi verilerin korunması
+- **Sağlığa uygun ortam** hakkı
+- **Dil barriyeri desteği** — tercüman veya aynı dilde hizmet
+
+### İhlal durumunda
+
+- Önce klinik yönetimine başvuru
+- Çözüm sağlanmazsa: **il sağlık müdürlüğü** (hastane şikayet kurulu)
+- Hekim etik ihlali: **Türk Tabipleri Birliği (TTB)** il tabip odası
+- Hukuki süreç: **sivil mahkeme + Sağlık Hukuku avukatı**
+- Yurt dışı hasta için: ülkenizdeki Türk Büyükelçiliği aracılığıyla da başvuru mümkün
+
+## 4. Sağlık Turizmi Şirketi vs Doğrudan Klinik
+
+Medical tourism iki şekilde organize edilir:
+
+### Sağlık turizmi (facilitator) şirketi
+
+- Şirket hastayı klinikle buluşturur
+- Paket: konaklama, transfer, tercüman, operasyon
+- Avantaj: **tek nokta hizmet**, dil problemi minimum
+- Dezavantaj: ek komisyon maliyet, bazı şirketler sadece aracı
+
+### Doğrudan klinik
+
+- Hasta kliniğin medical tourism birimiyle direkt iletişim
+- Klinik sadece tıbbi hizmet, konaklama/transfer ayrı
+- Avantaj: **şeffaflık**, direkt iletişim
+- Dezavantaj: daha fazla organizasyon kendi tarafta
+
+> 💡 **İpucu:** Facilitator seçerseniz, **hekim seçiminin size bırakıldığından emin olun**. "Şirket seçer" yaklaşımı fiyatın kaliteyi belirlemesine yol açabilir.
+
+## 5. Pre-op Evrak ve Hazırlık
+
+### Hasta tarafından sağlanacak
+
+- **Tıbbi geçmiş** (hastalık, ilaç kullanımı, alerjik reaksiyonlar)
+- **Lab test sonuçları** (kan sayımı, biyokimya, pıhtılaşma)
+- **Görüntüleme** (gerekiyorsa röntgen, MR, tomografi)
+- **Fotoğraf** (önceki tedavi sonuçları — kendi kişisel)
+- **Pasaport ve sigorta bilgisi**
+
+### Klinik tarafından sağlanacak
+
+- **Bilgilendirilmiş onam formu** (ana dilde, imzalı)
+- **Operasyon planı** (ne yapılacak, hangi teknik)
+- **Pre-op teste direktif**
+- **Post-op bakım planı**
+
+## 6. Operasyon Sonrası ve Komplikasyonlar
+
+### Normal iyileşme
+
+- Klinik tarafından **yazılı post-op talimat**
+- **Reçeteli ilaçlar**
+- Takip randevuları
+- Acil iletişim hattı
+
+### Komplikasyon durumunda
+
+- **Klinikle hemen iletişim** — çoğu klinik 7/24 iletişim hattı
+- Lokal sağlık hizmetine başvuru gerekirse → **operasyon raporu şart**
+- Ülkenize döndükten sonra komplikasyon → hekimiyle online konsültasyon
+
+> ⚠️ **Önemli:** Operasyon öncesi operasyon raporu, protez marka/lot, kullanılan malzeme listesi + hekim iletişim bilgisini **her zaman yanınızda bulundurun**. Komplikasyon durumunda kritik.
+
+## 7. Garanti ve Revizyon Politikası
+
+Türkiye'de "kalıcı sonuç garantisi" **yasal değildir** — ihlal. Ancak klinik **operasyonel garanti** sunabilir:
+
+- Saç ekimi: greft tutma düşükse ikinci seans indirimli/ücretsiz
+- Dental implant: implant marka garantisi (10-25 yıl)
+- Estetik cerrahi: revizyon operasyon maliyet politikası
+
+İmzalanan kontratta bu garantilerin yazılı olduğundan emin olun.
+
+## 8. Türkiye'de Sağlık Mevzuatı Ana Noktalar
+
+- **Öncesi-sonrası fotoğraf yayını yasak** (klinik reklamı)
+- **Fiyat reklamı yasak** (konsültasyonda verilir)
+- **"En iyi", "garantili", "%X başarı"** vaatleri yasak
+- **Kampanya / indirim reklamı** yasak
+- **"Tanıtım hediyesi"** reklam sayılır — yasak
+
+## Sık Sorulan Sorular
+
+### Türkiye'ye saç ekimi için gelmek güvenli mi?
+
+Yetkili hekim + akreditasyonlu klinik ise evet. [Saç ekimi klinik seçimi rehberimizi](/blog/sac-ekimi-klinik-secimi-rehberi) inceleyin.
+
+### Türkçe bilmiyorum, nasıl iletişim kuracağım?
+
+Modern medical tourism klinikleri İngilizce, Arapça, Rusça dillerinde hizmet verir. Konsültasyon öncesi dil hizmeti teyit edin.
+
+### Operasyondan sonra ne zaman dönebilirim?
+
+Operasyona göre değişir. Saç ekimi: 3-5 gün. Estetik cerrahi: 7-14 gün. Diş implantı: 2-3 gün. Hekim size özel takvim verir.
+
+### Sigortam Türkiye'de geçerli mi?
+
+Çoğu uluslararası özel sağlık sigortası medical tourism'de sınırlı. Öncesinde sigorta şirketinizle teyit edin.
+
+### Komplikasyon olursa ülkemde ne yapılır?
+
+Ülkenizdeki sağlık hizmetine başvurunuz; **Türkiye'deki operasyon raporu şart**. Türkiye'deki hekiminizle online konsültasyon mümkün.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: [
+      "estetik-cerrahi",
+      "dis-hekimligi",
+      "sac-ekimi",
+      "goz-hastaliklari",
+    ],
+    relatedProcedureSlugs: [
+      "sac-ekimi",
+      "rinoplasti",
+      "dis-implanti",
+      "lasik",
+    ],
+    sources: [
+      {
+        title: "Hasta Hakları Yönetmeliği",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.resmigazete.gov.tr",
+      },
+      {
+        title: "Uluslararası Sağlık Turizmi Yönetmeliği",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://shgm.saglik.gov.tr",
+      },
+      {
+        title: "Türk Tabipleri Birliği",
+        publisher: "TTB",
+        url: "https://www.ttb.org.tr",
+      },
+      {
+        title: "Medical Tourism Index Country Rankings",
+        publisher: "International Healthcare Research Center",
+        url: "https://www.medicaltourism.com",
+      },
+    ],
+  },
+
+  {
+    slug: "kadin-dogum-uzmani-secimi-rehberi",
+    title: "Kadın Doğum Uzmanı Seçimi: Normal Doğum, Sezaryen ve Takip",
+    excerpt:
+      "Kadın doğum uzmanı seçerken takip sıklığı, normal doğum/sezaryen tercihi, deneyim ve hastane akreditasyonu kriterleri.",
+    bodyMd: `[Kadın hastalıkları ve doğum](/branslar/kadin-hastaliklari-ve-dogum) uzmanı seçimi; gebelik ve doğum süreci boyunca devam eden uzun soluklu bir ilişkidir. Hekim seçimi sadece "sorun olduğunda" değil, tüm süreç planlamasını etkiler. Bu rehber **bilgilendirme amaçlıdır**; bireysel karar için hekiminize danışın.
+
+> 📌 Kadın hastalıkları ve doğum (KHD) uzmanlığı Türkiye'de 6 yıllık tıp + 5 yıllık uzmanlık eğitimi gerektirir.
+
+## 1. Alt-Uzmanlık ve İhtiyaç Eşleşmesi
+
+Kadın doğum alanı birçok alt-dalı içerir; hekim seçimi ihtiyaca göre değişir.
+
+### Jinekoloji (kadın sağlığı)
+
+- Rutin takip (pap smear, mamografi direktifi)
+- [Endometriozis](/blog/endometriozis-nedir-tani-tedavi), [PCOS](/blog/pcos-polikistik-over-belirtileri-tedavi)
+- Jinekolojik cerrahi (histeroskopi, laparoskopi)
+
+### Obstetri (gebelik + doğum)
+
+- Gebelik takibi
+- Doğum (normal, sezaryen)
+- Pre-term yönetimi
+
+### Perinatoloji (maternal-fetal medicine)
+
+- **Yüksek riskli gebelik** uzmanı
+- Çoğul gebelik, diyabet, hipertansiyon
+- Fetal anomali tanı ve takip
+
+### IVF ve üreme tıbbı
+
+- [Tüp bebek](/tedaviler/tup-bebek) tedavisi
+- İnfertilite değerlendirme
+- Hormon tedavileri
+
+### Jinekolojik onkoloji
+
+- Rahim, over, serviks kanseri
+- Kemoterapi + cerrahi
+
+> 💡 **İpucu:** Normal gebelik için jinekoloji uzmanı yeterli. Risk faktörü varsa (diyabet, hipertansiyon, çoğul gebelik, 35+ yaş) **perinatoloji** uzmanı değerlendirmeli.
+
+## 2. Doğum Tercih ve Hekim Yaklaşımı
+
+### Normal (vajinal) doğum
+
+- Doğal süreç
+- İyileşme hızlı (24-48 saat)
+- Düşük komplikasyon
+- Hekim yaklaşımı: sabır + izleme
+
+### Sezaryen
+
+- Cerrahi, planlı veya acil
+- İyileşme 4-6 hafta
+- Belirli endikasyonlarda zorunlu
+- Hekim yaklaşımı: cerrahi plan + takip
+
+### Türkiye'de sezaryen oranı
+
+Türkiye sezaryen oranı Dünya ortalamasının çok üzerinde (~%55-60). Bu durum sağlık politikası tartışma konusu. **Hekim seçimi normal doğum tercihinize uyumlu olmalı**.
+
+> ⚠️ **Dikkat:** Hekim ilk konsültasyonda "sezaryen yapacağız" diyor ama tıbbi gerekçe yoksa → tercih uyuşmazlığı. Başka bir hekim değerlendirmesi almak uygundur.
+
+## 3. Gebelik Takibi
+
+### Standart takip programı
+
+- **İlk trimester** (0-13 hafta): ayda 1 + ilk muayene
+- **İkinci trimester** (14-27 hafta): 3-4 haftada 1 muayene
+- **Üçüncü trimester** (28-40 hafta): 2 haftada 1, son ay haftada 1
+
+### Standart testler
+
+- **İlk muayene**: kan tayfı, idrar, enfeksiyon taraması
+- **11-14 hafta**: NT ultrasonu + ikili tarama
+- **20-22 hafta**: detaylı ikinci seviye ultrason
+- **24-28 hafta**: oral glukoz tolerans testi (OGTT)
+- **Son ay**: NST + kontrol
+
+## 4. Doğum Yapılacak Hastane Seçimi
+
+Hekim + hastane kombinasyonu önemli.
+
+### Hastane değerlendirmesi
+
+- **Yenidoğan yoğun bakım** (NICU) var mı?
+- **24/7 ebe ve hemşire** kadrosu
+- **Kan bankası** erişimi (postpartum kanama riski)
+- **Pediatrik** uzman nöbette mi?
+- **Epidural anestezi** hizmeti
+
+### Türkiye'de üç ana seçenek
+
+- **Devlet hastanesi** — SGK karşılar, hekim seçimi sınırlı
+- **Özel hastane** — hekim seçimi var, maliyet yüksek, SGK kısmi
+- **Üniversite hastanesi** — eğitim-araştırma, komplekse uygun
+
+## 5. Konsültasyon ve İletişim
+
+### Değerlendirme noktaları
+
+- Hekim sorularınıza detaylı cevap veriyor mu?
+- Risk ve komplikasyonları şeffafça açıklıyor mu?
+- Gebelik planlarınıza (iş, seyahat) uyumlu mu?
+- Alternatif doğum yöntemleri (su altı doğum, lamaze) hakkında ne düşünüyor?
+- Ebeveyn-hekim etkileşim tarzı size uygun mu?
+
+### İlk ziyarette sorulacak sorular
+
+- Tahmini takvim ve kontrol sıklığı
+- Hangi hastanede doğum yapılacak
+- Doğum ekibinin kompozisyonu
+- Acil durum iletişimi
+- Postpartum takip süresi
+
+## 6. Pre-natal + Perinatal Testler
+
+### Trimester bazlı önemli testler
+
+- **İlk trimester taraması**: NT + PAPP-A + hCG
+- **Cell-free DNA (NIPT)** — isteğe bağlı (yüksek yaş veya risk)
+- **Amniyosentez** (isteğe bağlı/gerekirse)
+- **İkinci trimester detaylı ultrason** (anomali taraması)
+- **OGTT** — gestasyonel diyabet taraması
+
+### Hekim test önerisi
+
+- Her test için **endikasyon ve risk/fayda** açıklamalı
+- "Her hastaya her test" **standart değil**
+- Yaş, aile öyküsü, önceki gebelik — testleri etkiler
+
+## 7. Doğum Planı
+
+Modern yaklaşım **yazılı doğum planı** hazırlamak. Bu bağlayıcı değildir ancak tercihlerinizi hekim ile paylaşır.
+
+### Doğum planında yer alacaklar
+
+- Normal doğum mu sezaryen mi (tercih)
+- Epidural anestezi tercihi
+- Kordon klemplemesi zamanı (gecikmeli bağlama tercihi)
+- Eş + doğum arkadaşı katılımı
+- Fotoğraf/video izinleri
+- Postpartum ten teması (skin-to-skin)
+- Emzirmeye başlama zamanı
+
+## 8. Postpartum Takip
+
+### Lohusalık döneminde takip
+
+- **Postpartum 2-3. gün** kontrol (sezaryen sonrası)
+- **6. hafta** jinekolojik muayene
+- **Depresyon taraması** (postpartum mood screening)
+- Emzirme desteği ve danışmanlığı
+
+## Sık Sorulan Sorular
+
+### Kadın doğum uzmanı erkek mi kadın mı olmalı?
+
+Tamamen **tercih meselesidir**. Yetkinlik cinsiyete bağlı değildir. Kendinizi rahat hissettiğiniz hekim en iyisidir.
+
+### Doğum için hastane mi yoksa evde mi?
+
+Türkiye'de ev doğumu yasal olarak sınırlı. Standart hastane doğumu güvenlik açısından öncelikli; acil müdahale hızı kritik.
+
+### Sezaryen yerine normal doğum isteyebilir miyim?
+
+Evet, **tıbbi engel yoksa** normal doğum hakkınızdır. Hekim size sabırla rehberlik etmeli, sezaryen baskısı yapmamalı.
+
+### Doğum sonrası ne zaman seks yapılabilir?
+
+Genellikle 4-6 hafta sonrası, postpartum kontrol sonrası. Ebeveynler ortak karar vermeli; doğumun tipine ve iyileşmeye göre değişir.
+
+### Türkiye'de tüp bebek başarı oranı nasıl?
+
+[Tüp bebek rehberimizde](/blog/tup-bebek-ivf-sureci-asamalar) detaylı var. Türkiye tüp bebek başarı oranları uluslararası ortalamanın üstünde.
+
+## Kaynaklar`,
+    authorName: AUTHOR,
+    medicalReviewerName: REVIEWER,
+    publishedAt: "2026-12-17",
+    lastReviewedAt: "2026-12-17",
+    nextReviewDueAt: "2027-12-17",
+    relatedSpecialtySlugs: ["kadin-hastaliklari-ve-dogum"],
+    relatedProcedureSlugs: ["tup-bebek"],
+    sources: [
+      {
+        title: "Türk Jinekoloji ve Obstetrik Derneği",
+        publisher: "TJOD",
+        url: "https://www.tjod.org",
+      },
+      {
+        title: "ACOG Committee Opinion: Safe Prevention of the Primary Cesarean Delivery",
+        publisher: "American College of Obstetricians and Gynecologists",
+        url: "https://www.acog.org",
+      },
+      {
+        title: "RCOG Clinical Guidelines",
+        publisher: "Royal College of Obstetricians and Gynaecologists",
+        url: "https://www.rcog.org.uk",
+      },
+      {
+        title: "WHO Recommendations on Maternal and Newborn Care",
+        publisher: "World Health Organization",
+        url: "https://www.who.int",
+      },
+    ],
+  },
 ];
 
 export function findBlogPost(slug: string): BlogPost | undefined {
