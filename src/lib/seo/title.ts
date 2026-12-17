@@ -11,8 +11,13 @@
  * Parantez ad temizleme: "Yüz Germe (Facelift)" → "Yüz Germe" (title için).
  */
 
+// 2026-12-17: Google 2026-06-07 Core Update sonrası "En İyi" pattern'li
+// başlıklar deceptive-title filter riski taşıyor (GSC'de tüm trafik branded
+// aramalar, jenerik sorgularda sıfır — algoritmik gömülme kanıtı). Default
+// FALSE'a çekildi; test gerekirse NEXT_PUBLIC_SEO_AGGRESSIVE_TITLES=true ile
+// açılır.
 export const SEO_AGGRESSIVE =
-  process.env.NEXT_PUBLIC_SEO_AGGRESSIVE_TITLES !== "false";
+  process.env.NEXT_PUBLIC_SEO_AGGRESSIVE_TITLES === "true";
 
 export const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "TurkaDoctor";
 export const SITE_URL =
