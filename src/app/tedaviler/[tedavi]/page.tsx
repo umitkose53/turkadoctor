@@ -498,23 +498,27 @@ export default async function ProcedurePage({
         </section>
       ) : null}
 
-      {/* Şehir kırılımı */}
+      {/* Şehir kırılımı → şehir×tedavi sayfası (high-intent "istanbul rinoplasti") */}
       {cityBreakdown.length > 0 ? (
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-zinc-900">
             Şehre göre {p.name}
           </h2>
           <p className="mt-1 text-sm text-zinc-600">
-            Alfabetik sıralı şehir bağlantıları
+            {cityBreakdown.length} şehirde {p.name} hizmeti veren hekimler
+            ve klinikler. Şehir adına tıklayarak o ildeki hekim ve klinik
+            dizinine ulaşın.
           </p>
           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3">
             {cityBreakdown.map((c) => (
               <Link
                 key={c.slug}
-                href={`/${c.slug}/${p.specialtySlug}`}
+                href={`/tedaviler/${p.slug}/${c.slug}`}
                 className="flex items-center justify-between rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm hover:border-zinc-300 hover:bg-zinc-50"
               >
-                <span className="font-medium text-zinc-800">{c.name}</span>
+                <span className="font-medium text-zinc-800">
+                  {c.name}&apos;da {p.name.replace(/ \(.+\)$/, "")}
+                </span>
                 <span className="text-xs text-zinc-500">{c.count}</span>
               </Link>
             ))}

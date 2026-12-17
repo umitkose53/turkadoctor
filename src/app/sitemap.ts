@@ -130,6 +130,19 @@ function curatedSitemap(now: Date): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  // Prosedür × şehir sayfaları — high-intent long-tail ("istanbul rinoplasti")
+  const procedureCityPaths: MetadataRoute.Sitemap = [];
+  for (const p of procedures) {
+    for (const c of cities) {
+      procedureCityPaths.push({
+        url: `${SITE_URL}/tedaviler/${p.slug}/${c.slug}`,
+        lastModified: now,
+        changeFrequency: "weekly",
+        priority: 0.75,
+      });
+    }
+  }
+
   const doctorPaths: MetadataRoute.Sitemap = doctors.map((d) => ({
     url: `${SITE_URL}/doktor/${d.slug}`,
     lastModified: now,
@@ -150,6 +163,7 @@ function curatedSitemap(now: Date): MetadataRoute.Sitemap {
     ...branchPaths,
     ...cityBranchPaths,
     ...procedurePaths,
+    ...procedureCityPaths,
     ...doctorPaths,
     ...clinicPaths,
   ];
