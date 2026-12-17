@@ -290,6 +290,12 @@ export function medicalProcedureLd(args: {
   slug: string;
   bodyLocation?: string;
   howPerformed?: string;
+  preparation?: string;
+  followup?: string;
+  indication?: string[];
+  contraindication?: string[];
+  seriousAdverseOutcome?: string[];
+  procedureType?: string;
   aggregateRating?: { ratingValue: number; reviewCount: number };
 }): JsonLd {
   const ld: JsonLd = {
@@ -302,6 +308,24 @@ export function medicalProcedureLd(args: {
   if (args.description) ld.description = args.description;
   if (args.bodyLocation) ld.bodyLocation = args.bodyLocation;
   if (args.howPerformed) ld.howPerformed = args.howPerformed;
+  if (args.preparation) ld.preparation = args.preparation;
+  if (args.followup) ld.followup = args.followup;
+  if (args.procedureType) ld.procedureType = args.procedureType;
+  if (args.indication?.length) {
+    ld.indication = args.indication.map((name) => ({
+      "@type": "MedicalIndication",
+      name,
+    }));
+  }
+  if (args.contraindication?.length) {
+    ld.contraindication = args.contraindication;
+  }
+  if (args.seriousAdverseOutcome?.length) {
+    ld.seriousAdverseOutcome = args.seriousAdverseOutcome.map((name) => ({
+      "@type": "MedicalEntity",
+      name,
+    }));
+  }
   if (args.aggregateRating) {
     ld.aggregateRating = {
       "@type": "AggregateRating",

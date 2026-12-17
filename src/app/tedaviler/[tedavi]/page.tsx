@@ -134,6 +134,12 @@ export default async function ProcedurePage({
     name: p.name,
     description: p.intro ?? p.description,
     slug: p.slug,
+    howPerformed: p.process?.join(" ") || p.methods?.map((m) => m.name).join(", "),
+    preparation: p.preparation?.join(" "),
+    followup: p.recovery?.map((r) => `${r.period}: ${r.description}`).join(" "),
+    indication: p.candidates,
+    contraindication: p.notCandidates,
+    seriousAdverseOutcome: p.risks,
   });
 
   const itemList = alphabeticalItemList({
