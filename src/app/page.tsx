@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     path: "/",
   }),
   title: {
-    absolute: `${SITE_NAME} — Türkiye Doktor ve Klinik Dizini`,
+    absolute: `Doktor Bul ve Klinik Rehberi Türkiye — Estetik, Saç, Diş | ${SITE_NAME}`,
   },
 };
 

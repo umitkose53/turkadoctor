@@ -9,9 +9,14 @@ import {
   findSpecialty,
   doctorsByCityAndSpecialty,
   clinicsByCityAndSpecialty,
+  doctorsBySpecialty,
+  clinicsBySpecialty,
   sortAlphabetical,
 } from "@/data";
-import { dtDoctorsByCityAndSpecialty } from "@/data/dt-doctors";
+import {
+  dtDoctorsByCityAndSpecialty,
+  dtDoctorsBySpecialty,
+} from "@/data/dt-doctors";
 
 import { DoctorCard } from "@/components/listing/DoctorCard";
 import { ClinicCard } from "@/components/listing/ClinicCard";
@@ -23,6 +28,7 @@ import {
   cityBranchDescription,
   cityBranchHeading,
   cityBranchTitle,
+  SITE_NAME,
   SITE_URL,
 } from "@/lib/seo/title";
 import {
@@ -83,7 +89,6 @@ export default async function CityBranchPage({
   const sp = findSpecialty(bransh);
   if (!city || !sp) notFound();
 
-  // Curated + DT havuzu — curated başa, dedupe slug bazlı
   const curatedDoctors = doctorsByCityAndSpecialty(city.slug, sp.slug);
   const dtDoctors = dtDoctorsByCityAndSpecialty(city.slug, sp.slug);
   const seenSlugs = new Set(curatedDoctors.map((d) => d.slug));
@@ -101,6 +106,42 @@ export default async function CityBranchPage({
   const clinics = allClinics.slice(0, DISPLAY_LIMIT);
   const remainingClinics = Math.max(0, allClinics.length - DISPLAY_LIMIT);
   const total = allDoctors.length + allClinics.length;
+
+  // Aynı branş, farklı şehirler — top 6
+  const relatedCities = cities
+    .filter((c) => c.slug !== city.slug)
+    .map((c) => ({
+      slug: c.slug,
+      name: c.name,
+      count:
+        doctorsByCityAndSpecialty(c.slug, sp.slug).length +
+        dtDoctorsByCityAndSpecialty(c.slug, sp.slug).length +
+        clinicsByCityAndSpecialty(c.slug, sp.slug).length,
+    }))
+    .filter((c) => c.count >= 5)
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 6);
+
+  // Aynı şehir, farklı branşlar — top 6
+  const allCitySpecialties = specialties
+    .filter((s) => s.slug !== sp.slug)
+    .map((s) => ({
+      slug: s.slug,
+      name: s.name,
+      count:
+        doctorsByCityAndSpecialty(city.slug, s.slug).length +
+        dtDoctorsByCityAndSpecialty(city.slug, s.slug).length +
+        clinicsByCityAndSpecialty(city.slug, s.slug).length,
+    }))
+    .filter((s) => s.count >= 5)
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 6);
+
+  // Türkiye genel toplam (branş) — "şehre göre dağılım" bilgisi için
+  const nationalTotal =
+    doctorsBySpecialty(sp.slug).length +
+    dtDoctorsBySpecialty(sp.slug).length +
+    clinicsBySpecialty(sp.slug).length;
 
   const heading = cityBranchHeading({ city: city.name, branch: sp.name });
   const path = `/${sehir}/${bransh}`;
@@ -136,6 +177,45 @@ export default async function CityBranchPage({
     about: { name: city.name, type: "City" },
   });
 
+  // MedicalWebPage — E-E-A-T sinyali, dateModified + reviewer
+  const medicalWebPageLd = sp.lastReviewedAt
+    ? {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        headline: heading,
+        description: cityBranchDescription({
+          city: city.name,
+          branch: sp.name,
+          count: total,
+        }),
+        url: `${SITE_URL}${path}`,
+        inLanguage: "tr-TR",
+        author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+        reviewedBy: sp.medicalReviewerName
+          ? { "@type": "Person", name: sp.medicalReviewerName }
+          : undefined,
+        dateModified: sp.lastReviewedAt,
+        lastReviewed: sp.lastReviewedAt,
+        about: { "@type": "MedicalSpecialty", name: sp.name },
+        publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+      }
+    : null;
+
+  // FAQ — branş datasından devşir, 4 ile sınırla
+  const faqLd =
+    sp.faq && sp.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          inLanguage: "tr-TR",
+          mainEntity: sp.faq.slice(0, 4).map((q) => ({
+            "@type": "Question",
+            name: q.question,
+            acceptedAnswer: { "@type": "Answer", text: q.answer },
+          })),
+        }
+      : null;
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
       <script
@@ -150,6 +230,18 @@ export default async function CityBranchPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(itemList) }}
       />
+      {medicalWebPageLd ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(medicalWebPageLd) }}
+        />
+      ) : null}
+      {faqLd ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(faqLd) }}
+        />
+      ) : null}
 
       {/* Breadcrumb */}
       <nav
@@ -233,23 +325,163 @@ export default async function CityBranchPage({
         </Disclaimer>
       ) : null}
 
-      {/* Hub içeriği — E-E-A-T sinyali (placeholder) */}
+      {/* Branş hakkında — city context'li */}
       <section className="mt-12 rounded-xl border border-zinc-200 bg-white p-6">
-        <h2 className="text-lg font-semibold text-zinc-900">
-          {city.name}&apos;da {sp.name} hakkında
+        <h2 className="text-xl font-semibold text-zinc-900">
+          {city.name}&apos;da {sp.name}
         </h2>
-        <p className="mt-3 text-sm leading-relaxed text-zinc-700">
-          {sp.description ??
-            `${city.name} ilinde ${sp.name} alanında hizmet veren hekim ve kliniklerin doğrulanmış dizinidir.`}{" "}
-          Listede yer alan profiller TTB sicil no doğrulaması, Sağlık Bakanlığı
-          ruhsatı ve uluslararası sertifika (JCI, ISO, Temos) doğrulamasından
-          geçer. İçerik bilgilendirme amaçlıdır; tedavi kararı için hekiminize
-          danışın.
-        </p>
-        <p className="mt-3 text-xs text-zinc-500">
-          Tıbbi inceleyici: TurkaDoctor Tıbbi Danışma Kurulu
+        <div className="mt-3 space-y-3 text-base leading-relaxed text-zinc-800">
+          <p>
+            {sp.intro ??
+              sp.description ??
+              `${sp.name}; tıbbın özel uzmanlık alanlarından biridir.`}
+          </p>
+          <p>
+            Bu sayfada {city.name} il sınırları içinde {sp.name} alanında hizmet
+            veren <strong>{allDoctors.length} doktor</strong> ve{" "}
+            <strong>{allClinics.length} klinik</strong> alfabetik sırayla
+            listelenir. Türkiye genelinde aynı branşta toplam{" "}
+            <strong>{nationalTotal} profil</strong> bulunmaktadır.
+          </p>
+          <p>
+            Listede yer alan tüm profiller; Türk Tabipleri Birliği (TTB) sicil
+            numarası, Sağlık Bakanlığı ruhsatı ve — varsa — uluslararası
+            akreditasyonlar (JCI, ISO 9001, Temos) üzerinden doğrulanır. Fiyat
+            bilgisi, kampanya veya sıralama bu platformda yayımlanmaz; tüm
+            listeler alfabetiktir ve içerik bilgilendirme amaçlıdır.
+          </p>
+        </div>
+      </section>
+
+      {/* Hekim seçim rehberi */}
+      <section className="mt-6 rounded-xl border border-zinc-200 bg-white p-6">
+        <h2 className="text-xl font-semibold text-zinc-900">
+          {sp.name} hekimi seçerken dikkat edilmesi gerekenler
+        </h2>
+        <ul className="mt-4 space-y-2 text-base leading-relaxed text-zinc-800">
+          <li>
+            <strong>TTB sicil kontrolü:</strong> Hekimin Türk Tabipleri Birliği
+            sicil numarasının aktif olduğundan emin olun. Bu sayfadaki her
+            doktor profilinde sicil doğrulama tarihi görünür.
+          </li>
+          <li>
+            <strong>Uzmanlık belgesi:</strong> {sp.name} alanında aktif uzmanlık
+            belgesi ve çalıştığı kurum bilgileri profilde yer alır.
+          </li>
+          <li>
+            <strong>Klinik akreditasyonları:</strong> Hastane veya klinik
+            tercihinde SB ruhsatı dışında JCI, ISO 9001 veya Temos gibi
+            uluslararası akreditasyonları değerlendirin.
+          </li>
+          <li>
+            <strong>Çoklu kaynak yorumlar:</strong> Tek bir platform yerine
+            Google, Trustpilot, WhatClinic gibi birden fazla kaynağın
+            sinyallerini karşılaştırın. TurkaDoctor profillerinde bu
+            kaynakların bağlantıları yer alır.
+          </li>
+          <li>
+            <strong>Komplikasyon ve risk şeffaflığı:</strong> Tedavi
+            kararı öncesinde hekim ile risk, iyileşme süreci ve alternatifler
+            hakkında detaylı görüşmek — garantili sonuç vaadinden kaçınmak
+            önemlidir.
+          </li>
+        </ul>
+        <p className="mt-4 text-xs text-zinc-500">
+          Bu kriterler bilgilendirme amaçlıdır; tedavi kararları için
+          hekiminize danışın.
         </p>
       </section>
+
+      {/* SSS — sp.faq devşirilmiş */}
+      {sp.faq && sp.faq.length > 0 ? (
+        <section className="mt-6 rounded-xl border border-zinc-200 bg-white p-6">
+          <h2 className="text-xl font-semibold text-zinc-900">
+            {sp.name} hakkında sık sorulan sorular
+          </h2>
+          <div className="mt-4 space-y-3">
+            {sp.faq.slice(0, 4).map((q, i) => (
+              <details
+                key={i}
+                className="group rounded-lg border border-zinc-200 bg-zinc-50 p-4 open:bg-white"
+              >
+                <summary className="cursor-pointer list-none text-sm font-semibold text-zinc-900 group-open:text-sky-700">
+                  <span aria-hidden className="mr-2">
+                    ›
+                  </span>
+                  {q.question}
+                </summary>
+                <div className="mt-2 text-sm leading-relaxed text-zinc-700">
+                  {q.answer.split("\n\n").map((para, j) => (
+                    <p key={j} className={j > 0 ? "mt-2" : undefined}>
+                      {para}
+                    </p>
+                  ))}
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {/* Aynı branş diğer şehirler */}
+      {relatedCities.length > 0 ? (
+        <section className="mt-6 rounded-xl border border-zinc-200 bg-white p-6">
+          <h2 className="text-xl font-semibold text-zinc-900">
+            Diğer şehirlerde {sp.name}
+          </h2>
+          <p className="mt-1 text-xs text-zinc-500">
+            {sp.name} alanında en fazla profil bulunan diğer şehirler.
+          </p>
+          <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-6">
+            {relatedCities.map((c) => (
+              <Link
+                key={c.slug}
+                href={`/${c.slug}/${sp.slug}`}
+                className="flex items-center justify-between rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm hover:border-zinc-300 hover:bg-zinc-50"
+              >
+                <span className="font-medium text-zinc-800">{c.name}</span>
+                <span className="text-xs text-zinc-500">{c.count}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {/* Aynı şehir diğer branşlar */}
+      {allCitySpecialties.length > 0 ? (
+        <section className="mt-6 rounded-xl border border-zinc-200 bg-white p-6">
+          <h2 className="text-xl font-semibold text-zinc-900">
+            {city.name}&apos;da öne çıkan diğer branşlar
+          </h2>
+          <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-6">
+            {allCitySpecialties.map((s) => (
+              <Link
+                key={s.slug}
+                href={`/${city.slug}/${s.slug}`}
+                className="flex items-center justify-between rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm hover:border-zinc-300 hover:bg-zinc-50"
+              >
+                <span className="font-medium text-zinc-800">{s.name}</span>
+                <span className="text-xs text-zinc-500">{s.count}</span>
+              </Link>
+            ))}
+          </div>
+          <p className="mt-4 text-sm text-zinc-600">
+            <Link
+              href={`/${city.slug}`}
+              className="text-sky-700 hover:underline"
+            >
+              {city.name} tüm branşları →
+            </Link>
+            {" · "}
+            <Link
+              href={`/branslar/${sp.slug}`}
+              className="text-sky-700 hover:underline"
+            >
+              Türkiye geneli {sp.name} →
+            </Link>
+          </p>
+        </section>
+      ) : null}
     </div>
   );
 }
